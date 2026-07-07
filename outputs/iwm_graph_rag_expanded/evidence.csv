@@ -1,0 +1,21 @@
+source_id,project,document,location,evidence_summary,confidence
+SRC_STEP1_PROPOSAL,Step1,CN-0000958484 Proposal,Slides 7-22,Original scope covering WP1-WP6.,observed
+SRC_STEP1_WP1_EXEC,Step1,CN-0000958484 WP1 Report,Executive summary,"Power-off tests measured induced voltage, resistance, inductance, capacitor value, and discharge behavior.",measured
+SRC_STEP1_WP2_EXEC,Step1,CN-0000958484 WP2 Report,Executive summary,"PCB reverse engineering identified boards, MCU, FPGA, gate driver, current sensor, IGBT, redundancy, gel/glue, and cooling structure.",observed_presumed
+SRC_STEP1_WP3_EXEC,Step1,CN-0000958484 WP3 Report,Summary,Intermediate review closed Step 1 Q&A and identified Step 2 needs.,observed
+SRC_STEP1_3OPL,Step1,CN-0000958484 3OPL,Items 1-25,All Step 1 questions were closed.,observed
+SRC_STEP2_PROPOSAL,Step2,CN-0001078483 Proposal,Slides 9-17,"Step 2 scope covered WP4, WP5, and WP6.",observed
+SRC_STEP2_WP4_REPORT,Step2,CN-0001078483 WP4 Report,Slides 9-20,WP4 used X-ray and waterjet cutting for internal investigation.,observed
+SRC_STEP2_A1_INDUCTANCE,Step2,A1 Coil Inductance Imbalanced,Slides 3-7,UW inductance difference explained by coupling and measurement condition.,observed_presumed
+SRC_STEP2_A2_CONNECTION,Step2,A2 Connection Diagram,Slides 3-4,"Connection diagram links capacitor ring, inverter, power board, controller board, gate driver, MCU, FPGA, stator, and U/V/W outputs.",observed
+SRC_STEP2_A3_POSITION_SENSOR,Step2,A3 Angle Sensor Investigation RevB,Slides 12-16,Two sensor boxes and a 64-tooth magnetic target were found.,observed_presumed
+SRC_STEP2_A4_COOLING,Step2,A4 Cooling Circuit Analysis,Slides 18-22,Two-lap coolant path directly cools IGBTs and cools stator core; capacitor is near cooling cavities.,observed
+SRC_STEP2_A5_CONNECTORS,Step2,A5 Connectors and Dust/Water Proof,Slides 3-8,"Cooling connectors, air filter, lip ring, HV cable terminal, and LV connector were investigated.",observed
+SRC_STEP2_A6_SPLINE,Step2,A6 Spline Investigation,Slide 3,Spline has 27 teeth and measured geometry.,observed
+SRC_STEP2_B1_B3_WINDING_STRUCTURE,Step2,B1/B2/B3 Internal Structure,Slides 3-7,"Winding subassembly uses steel core, PPS guide, copper winding, wire insulation, and overmold.",observed
+SRC_STEP2_B4_WINDING_SPEC,Step2,B4 Winding Specification,Slides 3-8,"Winding has 32 turns, two layers, and about 1.4 mm wire.",observed
+SRC_STEP2_B5_SLOT,Step2,B5 Slot Dimension,Workbook B5,Slot dimensions were extracted from scan data.,observed
+SRC_STEP2_B6_B8_PHASE_PATH,Step2,B6/B8 Phase Path,Slides/workbook,U/V/W path from PCB to stator windings is mapped using busbars and junction bars.,observed
+SRC_STEP2_3OPL,Step2,CN-0001078483 3OPL,Items 1-5,Step 2 questions were closed; coolant path and UW imbalance interpretation were confirmed.,observed
+SRC_STEP2_WP5_MODEL,Step2,WP5 Modeling Report,Slides 3-98,Amesim modeled 4-inverter and 1-inverter systems with six failure cases and safety logic.,simulated
+SRC_SYNTH_FMEA_ASSUMPTIONS,Demo,Synthetic FMEA assumptions,Expanded demo,"Demo-only FMEA ratings, causes, effects, and actions.",synthetic_demo

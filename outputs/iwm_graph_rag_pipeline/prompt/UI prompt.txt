@@ -1,0 +1,397 @@
+
+Build a modern GraphRAG Demo UI for FMEA (Failure Mode and Effects Analysis).
+
+The purpose of this demo is not just to provide a chatbot, but to clearly demonstrate how GraphRAG retrieves knowledge from a Knowledge Graph, reasons over relationships, and generates an FMEA response with evidence.
+
+The UI should look professional and be suitable for customer demonstrations.
+
+Overall Layout
+
+The page should consist of four sections.
+
++--------------------------------------------------------------------------------+
+| Question                                                                       |
+|--------------------------------------------------------------------------------|
+| What happens if the IGBT cooling system fails?                          [Ask]  |
++--------------------------------------------------------------------------------+
+
++-----------------------------+----------------------------+---------------------+
+|                             |                            |                     |
+| Knowledge Graph Explorer    | Chat / LLM Answer          | FMEA Record         |
+|                             |                            |                     |
+| (Interactive Graph)         | Natural language answer    | Structured FMEA     |
+|                             |                            | information         |
++-----------------------------+----------------------------+---------------------+
+
++--------------------------------------------------------------------------------+
+| Evidence Path                                                                  |
+| IGBT → cooled_by → Coolant → Cooling Failure → Overheating → Shutdown          |
++--------------------------------------------------------------------------------+
+1. Question Panel
+
+Top of the page.
+
+Components:
+
+Search textbox
+Ask button
+Example questions dropdown (optional)
+
+Example:
+
+What happens if the IGBT cooling system fails?
+2. Knowledge Graph Explorer
+
+This is the most important part of the demo.
+
+The graph should behave similarly to Neo4j Desktop / Neo4j Browser.
+
+Required interactions:
+
+Zoom in
+Zoom out
+Mouse wheel zoom
+Pan canvas
+Drag nodes
+Fit graph to screen
+Reset layout
+Click node
+Click relationship
+Expand neighboring nodes
+Collapse nodes
+Highlight shortest path
+Highlight GraphRAG evidence path
+
+The graph should use a force-directed layout.
+
+Different node types should have different colors.
+
+Example:
+
+IGBT
+
+ |
+
+cooled_by
+
+ |
+
+Coolant
+
+ |
+
+causes
+
+ |
+
+Overheating
+
+ |
+
+results_in
+
+ |
+
+Inverter Shutdown
+
+When GraphRAG retrieves a path, the nodes and edges used for answering should be highlighted.
+
+All unrelated nodes should become semi-transparent.
+
+Graph Toolbar
+
+Provide a toolbar above the graph.
+
+Buttons:
+
+–
+Fit
+Reset
+Expand
+Collapse
+Node Interaction
+
+Clicking a node should open a side popup or tooltip showing:
+
+Node Name
+
+Type
+
+Description
+
+Related Documents
+
+Connected Nodes
+Edge Interaction
+
+Clicking a relationship should display:
+
+Relationship
+
+Description
+
+Source
+
+Target
+3. Chat / LLM Answer
+
+The middle panel displays the GraphRAG-generated answer.
+
+Example:
+
+Failure Mode
+
+IGBT cooling failure
+
+Root Cause
+
+Coolant blockage
+
+Potential Effects
+
+• Overheating
+
+• Inverter derating
+
+• Torque disturbance
+
+• Inverter shutdown
+
+Recommendation
+
+Improve coolant diagnostics
+
+Increase thermal monitoring
+
+Display the answer in markdown with proper headings.
+
+4. FMEA Record Panel
+
+The right panel displays structured FMEA information instead of free text.
+
+Suggested layout:
+
+Case ID
+
+CASE_IGBT_COOLING
+
+Item
+
+IGBT Cooling Subsystem
+
+Function
+
+Switch phase current while maintaining thermal margin
+
+Failure Mode
+
+IGBT Cooling Failure
+
+Potential Cause
+
+• Coolant blockage
+
+• Leakage
+
+• Poor thermal contact
+
+Potential Effect
+
+• Overheating
+
+• Derating
+
+• Shutdown
+
+Severity
+
+8
+
+Occurrence
+
+3
+
+Detection
+
+4
+
+RPN
+
+96
+
+Recommended Action
+
+• Thermal monitoring
+
+• Coolant diagnostics
+
+Confidence
+
+92%
+
+Display S/O/D values as badges or colored chips.
+
+Highlight the RPN value.
+
+Evidence Panel
+
+Below the main panels, display the reasoning evidence.
+
+Evidence Path
+
+IGBT
+
+↓
+
+cooled_by
+
+↓
+
+Coolant
+
+↓
+
+Cooling Failure
+
+↓
+
+Overheating
+
+↓
+
+Derating
+
+↓
+
+Shutdown
+
+Also display retrieved documents.
+
+Example:
+
+Retrieved Documents
+
+✓ FMEA
+
+✓ Design Specification
+
+✓ Patent
+
+✓ Test Report
+Optional Tab Panel
+
+Instead of always showing everything, allow tabs.
+
+Answer
+
+FMEA
+
+Evidence
+
+Cypher Query
+GraphRAG Reasoning
+
+Show how GraphRAG generated the answer.
+
+Example:
+
+Question
+
+↓
+
+Retrieve Nodes
+
+↓
+
+Expand Relationships
+
+↓
+
+Rank Evidence
+
+↓
+
+Retrieve Documents
+
+↓
+
+LLM
+
+↓
+
+Generate FMEA
+
+This can be displayed as a horizontal stepper.
+
+Visual Style
+
+Modern engineering dashboard.
+
+Theme:
+
+White background
+Light gray cards
+Blue accent color
+Rounded corners
+Soft shadows
+
+Use a clean enterprise UI similar to:
+
+Neo4j Browser
+Microsoft Copilot
+Atlassian
+Siemens Xcelerator Portal
+Technical Requirements
+
+Preferred frontend:
+
+React
+TypeScript
+
+Graph library (preferred order):
+
+Cytoscape.js
+React Flow
+vis-network
+
+Use responsive layout.
+
+Graph should resize automatically.
+
+Use smooth animations.
+
+Highlight graph traversal with animation.
+
+Future Backend Integration
+
+The frontend should be designed so that it can later connect to GraphRAG APIs.
+
+Assume the backend will return JSON like:
+
+{
+  "question": "...",
+  "answer": "...",
+  "graph": {
+    "nodes": [],
+    "edges": [],
+    "highlightedPath": []
+  },
+  "fmea": {
+    "caseId": "...",
+    "severity": 8,
+    "occurrence": 3,
+    "detection": 4,
+    "rpn": 96,
+    "causes": [],
+    "effects": [],
+    "recommendations": []
+  },
+  "evidence": {
+    "documents": [],
+    "paths": []
+  }
+}
+
+Design the components so they can easily bind to this response.
+
+Goal: Create a polished, interactive GraphRAG FMEA Explorer that clearly demonstrates the end-to-end GraphRAG workflow—from user question, to knowledge graph retrieval, to evidence-based reasoning, to structured FMEA output—in a way that is intuitive and visually compelling for customer demonstrations.

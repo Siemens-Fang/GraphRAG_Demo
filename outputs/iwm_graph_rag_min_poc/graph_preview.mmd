@@ -1,0 +1,41 @@
+flowchart LR
+  subgraph Case1["Case 1: IGBT Cooling Failure"]
+    IGBT["IGBT"]
+    LLap["L-Shaped Coolant Lap"]
+    Cooling["Cooling Subsystem"]
+    FMcool["IGBT Cooling Failure"]
+    Blockage["Coolant Blockage / Leakage"]
+    Overheat["IGBT Overheating"]
+    TempDetect["Temperature / Thermal Proxy Detection"]
+    DirectCooling["Direct IGBT Cooling Architecture"]
+    TorqueDisturbance["Torque Disturbance"]
+
+    LLap -->|"cools"| IGBT
+    LLap -->|"part_of"| Cooling
+    FMcool -->|"affects"| IGBT
+    FMcool -->|"caused_by"| Blockage
+    FMcool -->|"causes_effect"| Overheat
+    FMcool -->|"detected_by synthetic_demo"| TempDetect
+    FMcool -->|"mitigated_by observed"| DirectCooling
+    Overheat -->|"may_lead_to synthetic_demo"| TorqueDisturbance
+  end
+
+  subgraph Case2["Case 2: Position Sensor Failure"]
+    PosSensor["Position Sensor Pair"]
+    Target64["64-Tooth Magnetic Target"]
+    FMpos["Position Sensor Failure"]
+    AvgCurrent["Non-Zero Average Line Current Detection"]
+    PCBLogic["PCB Safety Logic"]
+    Shutoff["Inverter Isolation / Shutoff"]
+    TCU["Torque Control Unit"]
+    Redistribute["Torque Redistribution"]
+    Continue["Continue Torque Control"]
+
+    PosSensor -->|"measures"| Target64
+    FMpos -->|"affects"| PosSensor
+    FMpos -->|"detected_by simulated"| AvgCurrent
+    AvgCurrent -->|"implemented_in"| PCBLogic
+    AvgCurrent -->|"triggers"| Shutoff
+    TCU -->|"controls"| Redistribute
+    Redistribute -->|"supports"| Continue
+  end

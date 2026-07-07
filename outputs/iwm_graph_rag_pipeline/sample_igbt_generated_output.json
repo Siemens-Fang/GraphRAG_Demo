@@ -1,0 +1,241 @@
+{
+  "question": "Create FMEA row for IGBT cooling failure",
+  "matched_node": {
+    "node_id": "FM_IGBT_COOLING_FAILURE",
+    "label": "IGBT Cooling Failure",
+    "node_type": "FailureMode",
+    "description": "Failure mode: IGBT Cooling Failure.",
+    "confidence": "synthetic_demo",
+    "source_ids": "SRC_STEP2_A4_COOLING;SRC_SYNTH_FMEA_ASSUMPTIONS"
+  },
+  "matched_terms": [
+    "coolant",
+    "cooling",
+    "failure",
+    "igbt",
+    "inverter",
+    "thermal"
+  ],
+  "answer": "Matched graph node: IGBT Cooling Failure [synthetic_demo].\nQuestion: Create FMEA row for IGBT cooling failure\nDetection path: Temperature or Thermal Proxy Detection.\nEffect path: IGBT Overheating.\nMitigation path: Direct IGBT Cooling Architecture.\nFMEA candidate: IGBT / Cooling Subsystem | IGBT cooling failure | RPN=96 | confidence=observed_plus_synthetic.\nEvidence used: Demo: Synthetic FMEA assumptions (Expanded demo) | Step1: CN-0000958484 WP2 Report (Executive summary) | Step2: A4 Cooling Circuit Analysis (Slides 18-22) | Step2: WP5 Modeling Report (Slides 3-98).",
+  "graph_paths": [
+    {
+      "source": "IGBT",
+      "relation": "has_function",
+      "target": "Switch Phase Current",
+      "confidence": "observed"
+    },
+    {
+      "source": "IGBT Cooling Failure",
+      "relation": "affects",
+      "target": "IGBT",
+      "confidence": "synthetic_demo"
+    },
+    {
+      "source": "IGBT Cooling Failure",
+      "relation": "caused_by",
+      "target": "Coolant Blockage or Leakage",
+      "confidence": "synthetic_demo"
+    },
+    {
+      "source": "IGBT Cooling Failure",
+      "relation": "causes_effect",
+      "target": "IGBT Overheating",
+      "confidence": "synthetic_demo"
+    },
+    {
+      "source": "IGBT Cooling Failure",
+      "relation": "detected_by",
+      "target": "Temperature or Thermal Proxy Detection",
+      "confidence": "synthetic_demo"
+    },
+    {
+      "source": "IGBT Cooling Failure",
+      "relation": "mitigated_by",
+      "target": "Direct IGBT Cooling Architecture",
+      "confidence": "observed"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "CAUSE_COOLANT_BLOCKAGE_OR_LEAKAGE",
+      "label": "Coolant Blockage or Leakage",
+      "node_type": "FailureCause",
+      "description": "Cause: Coolant Blockage or Leakage.",
+      "confidence": "synthetic_demo",
+      "source_ids": "SRC_SYNTH_FMEA_ASSUMPTIONS"
+    },
+    {
+      "node_id": "COMP_IGBT",
+      "label": "IGBT",
+      "node_type": "Component",
+      "description": "IGBT from IWM investigation.",
+      "confidence": "observed",
+      "source_ids": "SRC_STEP1_WP2_EXEC"
+    },
+    {
+      "node_id": "DETECT_TEMP_RISE",
+      "label": "Temperature or Thermal Proxy Detection",
+      "node_type": "DetectionMethod",
+      "description": "Detection method: Temperature or Thermal Proxy Detection.",
+      "confidence": "synthetic_demo",
+      "source_ids": "SRC_SYNTH_FMEA_ASSUMPTIONS"
+    },
+    {
+      "node_id": "EFFECT_IGBT_OVERHEATING",
+      "label": "IGBT Overheating",
+      "node_type": "FailureEffect",
+      "description": "Effect: IGBT Overheating.",
+      "confidence": "synthetic_demo",
+      "source_ids": "SRC_SYNTH_FMEA_ASSUMPTIONS"
+    },
+    {
+      "node_id": "FM_IGBT_COOLING_FAILURE",
+      "label": "IGBT Cooling Failure",
+      "node_type": "FailureMode",
+      "description": "Failure mode: IGBT Cooling Failure.",
+      "confidence": "synthetic_demo",
+      "source_ids": "SRC_STEP2_A4_COOLING;SRC_SYNTH_FMEA_ASSUMPTIONS"
+    },
+    {
+      "node_id": "FUNC_SWITCH_PHASE_CURRENT",
+      "label": "Switch Phase Current",
+      "node_type": "Function",
+      "description": "Function: Switch Phase Current.",
+      "confidence": "observed",
+      "source_ids": "SRC_STEP2_WP5_MODEL"
+    },
+    {
+      "node_id": "MITIGATE_DIRECT_COOLING",
+      "label": "Direct IGBT Cooling Architecture",
+      "node_type": "Mitigation",
+      "description": "Mitigation: Direct IGBT Cooling Architecture.",
+      "confidence": "observed",
+      "source_ids": "SRC_STEP2_A4_COOLING"
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "E015",
+      "source": "COMP_IGBT",
+      "target": "FUNC_SWITCH_PHASE_CURRENT",
+      "relation": "has_function",
+      "description": "IGBT switches phase current.",
+      "confidence": "observed",
+      "source_ids": "SRC_STEP1_WP2_EXEC"
+    },
+    {
+      "edge_id": "E064",
+      "source": "FM_IGBT_COOLING_FAILURE",
+      "target": "COMP_IGBT",
+      "relation": "affects",
+      "description": "FM_IGBT_COOLING_FAILURE affects COMP_IGBT.",
+      "confidence": "synthetic_demo",
+      "source_ids": "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+    },
+    {
+      "edge_id": "E065",
+      "source": "FM_IGBT_COOLING_FAILURE",
+      "target": "CAUSE_COOLANT_BLOCKAGE_OR_LEAKAGE",
+      "relation": "caused_by",
+      "description": "FM_IGBT_COOLING_FAILURE is caused by CAUSE_COOLANT_BLOCKAGE_OR_LEAKAGE.",
+      "confidence": "synthetic_demo",
+      "source_ids": "SRC_SYNTH_FMEA_ASSUMPTIONS"
+    },
+    {
+      "edge_id": "E066",
+      "source": "FM_IGBT_COOLING_FAILURE",
+      "target": "EFFECT_IGBT_OVERHEATING",
+      "relation": "causes_effect",
+      "description": "FM_IGBT_COOLING_FAILURE causes EFFECT_IGBT_OVERHEATING.",
+      "confidence": "synthetic_demo",
+      "source_ids": "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+    },
+    {
+      "edge_id": "E067",
+      "source": "FM_IGBT_COOLING_FAILURE",
+      "target": "DETECT_TEMP_RISE",
+      "relation": "detected_by",
+      "description": "FM_IGBT_COOLING_FAILURE is detected by DETECT_TEMP_RISE.",
+      "confidence": "synthetic_demo",
+      "source_ids": "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+    },
+    {
+      "edge_id": "E068",
+      "source": "FM_IGBT_COOLING_FAILURE",
+      "target": "MITIGATE_DIRECT_COOLING",
+      "relation": "mitigated_by",
+      "description": "FM_IGBT_COOLING_FAILURE is mitigated by MITIGATE_DIRECT_COOLING.",
+      "confidence": "observed",
+      "source_ids": "SRC_STEP2_WP5_MODEL;SRC_STEP2_A4_COOLING;SRC_STEP2_A5_CONNECTORS"
+    }
+  ],
+  "evidence": [
+    {
+      "source_id": "SRC_SYNTH_FMEA_ASSUMPTIONS",
+      "project": "Demo",
+      "document": "Synthetic FMEA assumptions",
+      "location": "Expanded demo",
+      "evidence_summary": "Demo-only FMEA ratings, causes, effects, and actions.",
+      "confidence": "synthetic_demo"
+    },
+    {
+      "source_id": "SRC_STEP1_WP2_EXEC",
+      "project": "Step1",
+      "document": "CN-0000958484 WP2 Report",
+      "location": "Executive summary",
+      "evidence_summary": "PCB reverse engineering identified boards, MCU, FPGA, gate driver, current sensor, IGBT, redundancy, gel/glue, and cooling structure.",
+      "confidence": "observed_presumed"
+    },
+    {
+      "source_id": "SRC_STEP2_A4_COOLING",
+      "project": "Step2",
+      "document": "A4 Cooling Circuit Analysis",
+      "location": "Slides 18-22",
+      "evidence_summary": "Two-lap coolant path directly cools IGBTs and cools stator core; capacitor is near cooling cavities.",
+      "confidence": "observed"
+    },
+    {
+      "source_id": "SRC_STEP2_WP5_MODEL",
+      "project": "Step2",
+      "document": "WP5 Modeling Report",
+      "location": "Slides 3-98",
+      "evidence_summary": "Amesim modeled 4-inverter and 1-inverter systems with six failure cases and safety logic.",
+      "confidence": "simulated"
+    },
+    {
+      "source_id": "SRC_STEP2_A5_CONNECTORS",
+      "project": "Step2",
+      "document": "A5 Connectors and Dust/Water Proof",
+      "location": "Slides 3-8",
+      "evidence_summary": "Cooling connectors, air filter, lip ring, HV cable terminal, and LV connector were investigated.",
+      "confidence": "observed"
+    }
+  ],
+  "fmea_rows": [
+    {
+      "case_id": "CASE_IGBT_COOLING",
+      "item": "IGBT / Cooling Subsystem",
+      "function": "Switch phase current while maintaining thermal margin",
+      "failure_mode": "IGBT cooling failure",
+      "cause": "Coolant blockage, leakage, poor thermal contact, air pocket, or degraded coolant flow",
+      "effect": "IGBT overheating, derating, inverter shutdown risk, torque disturbance",
+      "detection": "Temperature rise, coolant delta-T, inverter derating signal, thermal model residual",
+      "mitigation": "Direct IGBT coolant contact through L-shaped cavity; add thermal monitoring and coolant diagnostics",
+      "evidence_path": "IGBT -> cooled_by -> L-shaped coolant lap -> cooling failure -> overheating",
+      "confidence": "observed_plus_synthetic",
+      "s": "8",
+      "o": "3",
+      "d": "4",
+      "rpn": "96",
+      "synthetic_notes": "S/O/D and some FMEA fields are synthetic demo values."
+    }
+  ],
+  "confidence_summary": {
+    "synthetic_demo": 9,
+    "observed": 7,
+    "observed_presumed": 1,
+    "simulated": 1
+  },
+  "grounded_prompt": "You are generating a grounded Graph RAG answer for an IWM FMEA demo.\nUse only the graph context, evidence, confidence labels, and FMEA rows below.\nClearly separate observed/measured/simulated facts from synthetic_demo assumptions.\n\nQuestion: Create FMEA row for IGBT cooling failure\nMatched node: IGBT Cooling Failure (FM_IGBT_COOLING_FAILURE, synthetic_demo)\n\nGraph paths:\n- IGBT --has_function--> Switch Phase Current [observed]\n- IGBT Cooling Failure --affects--> IGBT [synthetic_demo]\n- IGBT Cooling Failure --caused_by--> Coolant Blockage or Leakage [synthetic_demo]\n- IGBT Cooling Failure --causes_effect--> IGBT Overheating [synthetic_demo]\n- IGBT Cooling Failure --detected_by--> Temperature or Thermal Proxy Detection [synthetic_demo]\n- IGBT Cooling Failure --mitigated_by--> Direct IGBT Cooling Architecture [observed]\n\nEvidence:\n- Demo | Synthetic FMEA assumptions | Expanded demo | synthetic_demo: Demo-only FMEA ratings, causes, effects, and actions.\n- Step1 | CN-0000958484 WP2 Report | Executive summary | observed_presumed: PCB reverse engineering identified boards, MCU, FPGA, gate driver, current sensor, IGBT, redundancy, gel/glue, and cooling structure.\n- Step2 | A4 Cooling Circuit Analysis | Slides 18-22 | observed: Two-lap coolant path directly cools IGBTs and cools stator core; capacitor is near cooling cavities.\n- Step2 | WP5 Modeling Report | Slides 3-98 | simulated: Amesim modeled 4-inverter and 1-inverter systems with six failure cases and safety logic.\n- Step2 | A5 Connectors and Dust/Water Proof | Slides 3-8 | observed: Cooling connectors, air filter, lip ring, HV cable terminal, and LV connector were investigated.\n\nFMEA candidate rows:\n- CASE_IGBT_COOLING: item=IGBT / Cooling Subsystem; failure=IGBT cooling failure; detection=Temperature rise, coolant delta-T, inverter derating signal, thermal model residual; mitigation=Direct IGBT coolant contact through L-shaped cavity; add thermal monitoring and coolant diagnostics; RPN=96; confidence=observed_plus_synthetic; notes=S/O/D and some FMEA fields are synthetic demo values.\n\nConfidence summary: observed=7, observed_presumed=1, simulated=1, synthetic_demo=9\n\nAnswer format:\n1. Direct answer in 2-4 sentences.\n2. Graph path used.\n3. Evidence and confidence.\n4. FMEA candidate row if available.",
+  "generated_answer": "1. Direct answer: IGBT Cooling Failure is the matched graph node and is labeled `synthetic_demo`. The retrieved graph connects it to detection, effect, mitigation, and source evidence.\n2. Graph path used: detection=Temperature or Thermal Proxy Detection; effect=IGBT Overheating; mitigation=Direct IGBT Cooling Architecture.\n3. Evidence and confidence: Demo / Synthetic FMEA assumptions (synthetic_demo) | Step1 / CN-0000958484 WP2 Report (observed_presumed) | Step2 / A4 Cooling Circuit Analysis (observed) | Step2 / WP5 Modeling Report (simulated).\n4. FMEA candidate row: Item=`IGBT / Cooling Subsystem`, Function=`Switch phase current while maintaining thermal margin`, Failure Mode=`IGBT cooling failure`, Effect=`IGBT overheating, derating, inverter shutdown risk, torque disturbance`, Detection=`Temperature rise, coolant delta-T, inverter derating signal, thermal model residual`, Mitigation=`Direct IGBT coolant contact through L-shaped cavity; add thermal monitoring and coolant diagnostics`, RPN=96, confidence=`observed_plus_synthetic`. Note: S/O/D and some FMEA fields are synthetic demo values."
+}

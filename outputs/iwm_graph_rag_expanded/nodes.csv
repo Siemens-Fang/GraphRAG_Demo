@@ -1,0 +1,97 @@
+node_id,label,node_type,description,confidence,source_ids
+SYS_IWM,IWM System,System,Protean-style in-wheel motor system.,observed,SRC_STEP1_PROPOSAL;SRC_STEP2_PROPOSAL
+SUBSYS_DRIVE,Electric Drive Subsystem,Subsystem,"Motor, inverter, controller, sensors, and torque control.",observed,SRC_STEP2_WP5_MODEL
+SUBSYS_MOTOR,Motor Subsystem,Subsystem,"Rotor, stator, windings, and electromagnetic conversion.",observed,SRC_STEP1_WP1_EXEC;SRC_STEP2_WP4_REPORT
+SUBSYS_INVERTER,Four-Inverter Subsystem,Subsystem,Four-inverter architecture.,observed,SRC_STEP1_WP2_EXEC;SRC_STEP2_WP5_MODEL
+SUBSYS_PCB,PCB Subsystem,Subsystem,Controller and power board structure.,observed,SRC_STEP1_WP2_EXEC
+SUBSYS_COOLING,Cooling Subsystem,Subsystem,Two-lap coolant architecture.,observed,SRC_STEP2_A4_COOLING;SRC_STEP2_3OPL
+SUBSYS_POSITION,Position Sensing Subsystem,Subsystem,Sensor pair and magnetic target.,observed_presumed,SRC_STEP2_A3_POSITION_SENSOR
+SUBSYS_CONNECTOR_SEAL,Connector and Sealing Subsystem,Subsystem,"Connectors, cable gland, air vent, and sealing.",observed,SRC_STEP2_A5_CONNECTORS
+COMP_CONTROLLER_BOARD,Controller Board,Component,Controller Board from IWM investigation.,observed,SRC_STEP1_WP2_EXEC;SRC_STEP2_A2_CONNECTION
+COMP_POWER_BOARD,Power Board,Component,Power Board from IWM investigation.,observed,SRC_STEP1_WP2_EXEC;SRC_STEP2_A2_CONNECTION
+COMP_MCU,Texas Instruments TMS570 MCU,Component,Texas Instruments TMS570 MCU from IWM investigation.,observed,SRC_STEP1_WP2_EXEC
+COMP_FPGA,FPGA / Programmable Logic,Component,FPGA / Programmable Logic from IWM investigation.,observed,SRC_STEP1_WP2_EXEC
+COMP_GATE_DRIVER,Broadcom ACPL-32JT Gate Driver,Component,Broadcom ACPL-32JT Gate Driver from IWM investigation.,observed,SRC_STEP1_WP2_EXEC
+COMP_IGBT,IGBT,Component,IGBT from IWM investigation.,observed,SRC_STEP1_WP2_EXEC
+COMP_CURRENT_SENSOR,Allegro A1366 Current Sensor,Component,Allegro A1366 Current Sensor from IWM investigation.,observed,SRC_STEP1_WP2_EXEC
+COMP_CAPACITOR,Capacitor Ring,Component,Capacitor Ring from IWM investigation.,observed,SRC_STEP1_WP1_EXEC;SRC_STEP2_A4_COOLING
+COMP_DISCHARGE_RESISTOR,Discharge Resistor,Component,Discharge Resistor from IWM investigation.,observed,SRC_STEP1_WP1_EXEC
+COMP_STATOR,Stator,Component,Stator from IWM investigation.,observed,SRC_STEP2_WP4_REPORT
+COMP_ROTOR,Rotor,Component,Rotor from IWM investigation.,observed,SRC_STEP2_WP4_REPORT
+COMP_STATOR_CORE,Stator Core,Component,Stator Core from IWM investigation.,observed,SRC_STEP2_A4_COOLING;SRC_STEP2_B1_B3_WINDING_STRUCTURE
+COMP_WINDING_SUBASM,Winding Subassembly,Component,Winding Subassembly from IWM investigation.,observed,SRC_STEP2_B1_B3_WINDING_STRUCTURE
+COMP_COPPER_WINDING,Copper Winding,Component,Copper Winding from IWM investigation.,observed,SRC_STEP2_B4_WINDING_SPEC
+COMP_PPS_GUIDE,PPS Plastic Guide,Component,PPS Plastic Guide from IWM investigation.,observed,SRC_STEP2_B1_B3_WINDING_STRUCTURE
+COMP_WIRE_INSULATION,Wire Insulation,Component,Wire Insulation from IWM investigation.,observed,SRC_STEP2_B1_B3_WINDING_STRUCTURE
+COMP_OVERMOLD,Over-Molded Plastic,Component,Over-Molded Plastic from IWM investigation.,observed,SRC_STEP2_B1_B3_WINDING_STRUCTURE
+COMP_SLOT,Stator Slot,Component,Stator Slot from IWM investigation.,observed,SRC_STEP2_B5_SLOT
+COMP_BUSBAR,UVW Busbar / Junction Bar,Component,UVW Busbar / Junction Bar from IWM investigation.,observed,SRC_STEP2_B6_B8_PHASE_PATH
+COMP_NEUTRAL_BAR,Neutral Junction Bar,Component,Neutral Junction Bar from IWM investigation.,observed,SRC_STEP2_B6_B8_PHASE_PATH
+COMP_COOLANT_L_LAP,L-Shaped Coolant Lap,Component,L-Shaped Coolant Lap from IWM investigation.,observed,SRC_STEP2_A4_COOLING;SRC_STEP2_3OPL
+COMP_COOLANT_I_LAP,I-Shaped Coolant Lap,Component,I-Shaped Coolant Lap from IWM investigation.,observed,SRC_STEP2_A4_COOLING;SRC_STEP2_3OPL
+COMP_COOLING_CONNECTOR,Cooling Connector,Component,Cooling Connector from IWM investigation.,observed,SRC_STEP2_A5_CONNECTORS
+COMP_LIP_RING,Lip Ring,Component,Lip Ring from IWM investigation.,observed,SRC_STEP2_A5_CONNECTORS
+COMP_AIR_FILTER,Air Vent / Filter,Component,Air Vent / Filter from IWM investigation.,observed,SRC_STEP2_A5_CONNECTORS
+COMP_HV_CABLE,HV Cable and Terminal Nuts,Component,HV Cable and Terminal Nuts from IWM investigation.,observed,SRC_STEP2_A5_CONNECTORS
+COMP_LV_CONNECTOR,14-Pin Low-Voltage Connector,Component,14-Pin Low-Voltage Connector from IWM investigation.,observed,SRC_STEP2_A5_CONNECTORS
+COMP_SPLINE,Hub Spline,Component,Hub Spline from IWM investigation.,observed,SRC_STEP2_A6_SPLINE
+COMP_POS_SENSOR,Position Sensor Pair,Component,Position Sensor Pair from IWM investigation.,observed,SRC_STEP2_A3_POSITION_SENSOR
+COMP_MAG_TARGET,64-Tooth Magnetic Target,Component,64-Tooth Magnetic Target from IWM investigation.,observed,SRC_STEP2_A3_POSITION_SENSOR
+COMP_TCU,Torque Control Unit,ControlLogic,Torque Control Unit from IWM investigation.,simulated,SRC_STEP2_WP5_MODEL
+COMP_PCB_LOGIC,PCB Safety Logic,ControlLogic,PCB Safety Logic from IWM investigation.,simulated,SRC_STEP2_WP5_MODEL
+DESIGN_GEL,PCB Gel Protection,DesignFeature,PCB Gel Protection design feature.,observed_presumed,SRC_STEP1_WP2_EXEC
+DESIGN_GLUE,PCB Glue Fixing,DesignFeature,PCB Glue Fixing design feature.,observed_presumed,SRC_STEP1_WP2_EXEC
+DESIGN_REDUNDANT_BOARDS,Left/Right Board Redundancy,DesignFeature,Left/Right Board Redundancy design feature.,observed_presumed,SRC_STEP1_WP2_EXEC;SRC_STEP2_WP5_MODEL
+DESIGN_DUAL_LOCKSTEP,Dual Lock-Step MCU,DesignFeature,Dual Lock-Step MCU design feature.,observed_presumed,SRC_STEP1_WP2_EXEC
+PARAM_POLE_PAIRS,32 Pole Pairs / 64 Poles,MeasuredParameter,32 Pole Pairs / 64 Poles measured or observed parameter.,measured,SRC_STEP1_WP1_EXEC
+PARAM_RESISTANCE,Inter-Phase Resistance 218 mOhm,MeasuredParameter,Inter-Phase Resistance 218 mOhm measured or observed parameter.,measured,SRC_STEP1_WP1_EXEC
+PARAM_INDUCTANCE,Coil Inductance 1.1-1.5 mH,MeasuredParameter,Coil Inductance 1.1-1.5 mH measured or observed parameter.,measured,SRC_STEP1_WP1_EXEC
+PARAM_UW_IMBALANCE,UW Inductance Imbalance,MeasuredParameter,UW Inductance Imbalance measured or observed parameter.,measured,SRC_STEP1_WP1_EXEC;SRC_STEP2_A1_INDUCTANCE;SRC_STEP2_3OPL
+PARAM_CAP_VALUE,Capacitor 210.84 uF,MeasuredParameter,Capacitor 210.84 uF measured or observed parameter.,measured,SRC_STEP1_WP1_EXEC
+PARAM_SLOT_DIM,Slot Dimensions,MeasuredParameter,Slot Dimensions measured or observed parameter.,observed,SRC_STEP2_B5_SLOT
+PARAM_WINDING_TURNS,32 Turns per Coil,MeasuredParameter,32 Turns per Coil measured or observed parameter.,observed,SRC_STEP2_B4_WINDING_SPEC
+PARAM_WIRE_DIAMETER,Wire Diameter 1.4 mm,MeasuredParameter,Wire Diameter 1.4 mm measured or observed parameter.,observed,SRC_STEP2_B4_WINDING_SPEC
+PARAM_COOLING_LAPS,Two-Lap Cooling Path,MeasuredParameter,Two-Lap Cooling Path measured or observed parameter.,observed,SRC_STEP2_A4_COOLING;SRC_STEP2_3OPL
+FUNC_SWITCH_PHASE_CURRENT,Switch Phase Current,Function,Function: Switch Phase Current.,observed,SRC_STEP2_WP5_MODEL
+FUNC_CONTROL_TORQUE,Control Torque,Function,Function: Control Torque.,observed,SRC_STEP2_WP5_MODEL
+FUNC_REMOVE_HEAT,Remove Heat,Function,Function: Remove Heat.,observed,SRC_STEP2_WP5_MODEL
+FUNC_ESTIMATE_ROTOR_POSITION,Estimate Rotor Position,Function,Function: Estimate Rotor Position.,observed,SRC_STEP2_WP5_MODEL
+FUNC_MEASURE_PHASE_CURRENT,Measure Phase Current,Function,Function: Measure Phase Current.,observed,SRC_STEP2_WP5_MODEL
+FUNC_INSULATE_WINDINGS,Insulate Windings,Function,Function: Insulate Windings.,observed,SRC_STEP2_WP5_MODEL
+FUNC_SEAL_AGAINST_DUST_AND_WATER,Seal Against Dust and Water,Function,Function: Seal Against Dust and Water.,observed,SRC_STEP2_WP5_MODEL
+FUNC_CONTINUE_TORQUE_CONTROL,Continue Torque Control,Function,Function: Continue Torque Control.,observed,SRC_STEP2_WP5_MODEL
+DETECT_CURRENT_DEVIATION,Current Target Deviation Detection,DetectionMethod,Detection method: Current Target Deviation Detection.,simulated,SRC_STEP2_WP5_MODEL
+DETECT_INVERTER_DISCREPANCY,Inverter Current Discrepancy Detection,DetectionMethod,Detection method: Inverter Current Discrepancy Detection.,simulated,SRC_STEP2_WP5_MODEL
+DETECT_NONZERO_AVG_CURRENT,Non-Zero Average Line Current Detection,DetectionMethod,Detection method: Non-Zero Average Line Current Detection.,simulated,SRC_STEP2_WP5_MODEL
+DETECT_PEAK_CURRENT,Peak Current Detection,DetectionMethod,Detection method: Peak Current Detection.,simulated,SRC_STEP2_WP5_MODEL
+DETECT_TEMP_RISE,Temperature or Thermal Proxy Detection,DetectionMethod,Detection method: Temperature or Thermal Proxy Detection.,synthetic_demo,SRC_SYNTH_FMEA_ASSUMPTIONS
+MITIGATE_DIRECT_COOLING,Direct IGBT Cooling Architecture,Mitigation,Mitigation: Direct IGBT Cooling Architecture.,observed,SRC_STEP2_A4_COOLING
+MITIGATE_INVERTER_SHUTOFF,Inverter Isolation and Shutoff,Mitigation,Mitigation: Inverter Isolation and Shutoff.,simulated,SRC_STEP2_WP5_MODEL
+MITIGATE_TORQUE_REDIST,Torque Redistribution Across Active Inverters,Mitigation,Mitigation: Torque Redistribution Across Active Inverters.,simulated,SRC_STEP2_WP5_MODEL
+MITIGATE_REDUNDANCY,Four-Inverter Redundancy,Mitigation,Mitigation: Four-Inverter Redundancy.,simulated,SRC_STEP2_WP5_MODEL
+MITIGATE_INSULATION,Physical Insulation Stack,Mitigation,Mitigation: Physical Insulation Stack.,observed,SRC_STEP2_B1_B3_WINDING_STRUCTURE
+MITIGATE_SEALING,Dust/Water Sealing Architecture,Mitigation,Mitigation: Dust/Water Sealing Architecture.,observed,SRC_STEP2_A5_CONNECTORS
+FM_IGBT_COOLING_FAILURE,IGBT Cooling Failure,FailureMode,Failure mode: IGBT Cooling Failure.,synthetic_demo,SRC_STEP2_A4_COOLING;SRC_SYNTH_FMEA_ASSUMPTIONS
+FM_POSITION_SENSOR_FAILURE,Position Sensor Failure,FailureMode,Failure mode: Position Sensor Failure.,simulated,SRC_STEP2_WP5_MODEL;SRC_STEP2_A3_POSITION_SENSOR
+FM_CURRENT_SENSOR_FAILURE,Current Sensor Failure,FailureMode,Failure mode: Current Sensor Failure.,simulated,SRC_STEP2_WP5_MODEL;SRC_STEP1_WP2_EXEC
+FM_CONTROLLER_COMM_FAILURE,Controller Communication Failure,FailureMode,Failure mode: Controller Communication Failure.,simulated,SRC_STEP2_WP5_MODEL
+FM_CONTROLLER_FAILURE,Controller Failure,FailureMode,Failure mode: Controller Failure.,simulated,SRC_STEP2_WP5_MODEL
+FM_INVERTER_COMMAND_FAILURE,Inverter Command Failure,FailureMode,Failure mode: Inverter Command Failure.,simulated,SRC_STEP2_WP5_MODEL
+FM_INVERTER_OPEN_CIRCUIT,Inverter Open Circuit Failure,FailureMode,Failure mode: Inverter Open Circuit Failure.,simulated,SRC_STEP2_WP5_MODEL
+FM_WINDING_INSULATION_FAILURE,Winding Insulation Failure,FailureMode,Failure mode: Winding Insulation Failure.,synthetic_demo,SRC_STEP2_B1_B3_WINDING_STRUCTURE;SRC_SYNTH_FMEA_ASSUMPTIONS
+FM_DUST_WATER_INGRESS,Dust or Water Ingress,FailureMode,Failure mode: Dust or Water Ingress.,synthetic_demo,SRC_STEP2_A5_CONNECTORS;SRC_SYNTH_FMEA_ASSUMPTIONS
+FM_HV_TERMINAL_LOOSENING,HV Terminal Loosening,FailureMode,Failure mode: HV Terminal Loosening.,synthetic_demo,SRC_STEP2_A5_CONNECTORS;SRC_SYNTH_FMEA_ASSUMPTIONS
+CAUSE_COOLANT_BLOCKAGE_OR_LEAKAGE,Coolant Blockage or Leakage,FailureCause,Cause: Coolant Blockage or Leakage.,synthetic_demo,SRC_SYNTH_FMEA_ASSUMPTIONS
+CAUSE_SIGNAL_LOSS_OR_CORRUPTION,Signal Loss or Corruption,FailureCause,Cause: Signal Loss or Corruption.,synthetic_demo,SRC_SYNTH_FMEA_ASSUMPTIONS
+CAUSE_INSULATION_DEGRADATION,Insulation Degradation,FailureCause,Cause: Insulation Degradation.,synthetic_demo,SRC_SYNTH_FMEA_ASSUMPTIONS
+CAUSE_SEAL_OR_FILTER_DEGRADATION,Seal or Filter Degradation,FailureCause,Cause: Seal or Filter Degradation.,synthetic_demo,SRC_SYNTH_FMEA_ASSUMPTIONS
+EFFECT_IGBT_OVERHEATING,IGBT Overheating,FailureEffect,Effect: IGBT Overheating.,synthetic_demo,SRC_SYNTH_FMEA_ASSUMPTIONS
+EFFECT_TORQUE_DISTURBANCE,Torque Disturbance,FailureEffect,Effect: Torque Disturbance.,simulated,SRC_STEP2_WP5_MODEL
+EFFECT_INVERTER_PAIR_SHUTOFF,Inverter Pair Shutoff,FailureEffect,Effect: Inverter Pair Shutoff.,simulated,SRC_STEP2_WP5_MODEL
+EFFECT_SINGLE_INVERTER_SHUTOFF,Single Inverter Shutoff,FailureEffect,Effect: Single Inverter Shutoff.,simulated,SRC_STEP2_WP5_MODEL
+EFFECT_MAINTAINED_TORQUE_CONTROL_CONTINUITY,Maintained Torque Control Continuity,FailureEffect,Effect: Maintained Torque Control Continuity.,simulated,SRC_STEP2_WP5_MODEL
+EFFECT_TORQUE_CONTROL_FUNCTION_FAILURE,Torque Control Function Failure,FailureEffect,Effect: Torque Control Function Failure.,simulated,SRC_STEP2_WP5_MODEL
+EFFECT_SHORT_CIRCUIT_OR_GROUND_FAULT,Short Circuit or Ground Fault,FailureEffect,Effect: Short Circuit or Ground Fault.,synthetic_demo,SRC_SYNTH_FMEA_ASSUMPTIONS
+EFFECT_CORROSION_OR_CONTAMINATION,Corrosion or Contamination,FailureEffect,Effect: Corrosion or Contamination.,synthetic_demo,SRC_SYNTH_FMEA_ASSUMPTIONS
+SIM_4INV_FAILURE_TEST,4-Inverter Failure Test,SimulationCase,WP5 4-inverter failure simulation.,simulated,SRC_STEP2_WP5_MODEL
+SIM_1INV_FAILURE_TEST,1-Inverter Failure Test,SimulationCase,WP5 1-inverter comparison simulation.,simulated,SRC_STEP2_WP5_MODEL

@@ -1,0 +1,75 @@
+flowchart LR
+  IWM["IWM System"]
+  Drive["Electric Drive Subsystem"]
+  Motor["Motor Subsystem"]
+  PCB["PCB Subsystem"]
+  Cooling["Cooling Subsystem"]
+  Position["Position Sensing Subsystem"]
+  Seal["Connector and Sealing Subsystem"]
+
+  Drive -->|"part_of"| IWM
+  Motor -->|"part_of"| IWM
+  PCB -->|"part_of"| IWM
+  Cooling -->|"part_of"| IWM
+  Position -->|"part_of"| IWM
+  Seal -->|"part_of"| IWM
+
+  subgraph Architecture["Architecture and Observed Components"]
+    PowerBoard["Power Board"]
+    ControllerBoard["Controller Board"]
+    MCU["TMS570 MCU"]
+    FPGA["FPGA"]
+    GateDriver["Gate Driver"]
+    IGBT["IGBT"]
+    CurrentSensor["Current Sensor"]
+    Stator["Stator"]
+    Winding["Winding Subassembly"]
+    PPS["PPS Guide"]
+    Busbar["UVW Busbar"]
+    PosSensor["Position Sensor Pair"]
+    Target64["64-Tooth Magnetic Target"]
+    LLap["L-Shaped Coolant Lap"]
+    ILap["I-Shaped Coolant Lap"]
+  end
+
+  ControllerBoard --> MCU
+  MCU --> FPGA
+  FPGA --> GateDriver
+  GateDriver --> IGBT
+  CurrentSensor -->|"measures"| IGBT
+  LLap -->|"cools"| IGBT
+  ILap -->|"cools"| Stator
+  Stator --> Winding
+  PPS -->|"insulates"| Winding
+  Busbar -->|"welded_to"| Winding
+  PosSensor -->|"measures"| Target64
+
+  subgraph Failures["Failure Modes and Controls"]
+    FPos["Position Sensor Failure"]
+    FCurrent["Current Sensor Failure"]
+    FComm["Controller Communication Failure"]
+    FInvCmd["Inverter Command Failure"]
+    FOpen["Inverter Open Circuit"]
+    FCool["IGBT Cooling Failure"]
+    FWinding["Winding Insulation Failure"]
+    DetectAvg["Non-Zero Average Current"]
+    DetectPeak["Peak Current Detection"]
+    DetectDisc["Inverter Current Discrepancy"]
+    Shutoff["Inverter Shutoff"]
+    TCU["Torque Control Unit"]
+    Redistribute["Torque Redistribution"]
+    Continuity["Torque Control Continuity"]
+  end
+
+  FPos -->|"detected_by"| DetectAvg
+  FCurrent -->|"detected_by"| DetectPeak
+  FComm -->|"detected_by"| DetectDisc
+  FInvCmd -->|"detected_by"| DetectDisc
+  FOpen -->|"detected_by"| DetectDisc
+  DetectAvg -->|"triggers"| Shutoff
+  DetectPeak -->|"triggers"| Shutoff
+  DetectDisc -->|"triggers"| Shutoff
+  TCU -->|"controls"| Redistribute
+  Redistribute -->|"supports"| Continuity
+  FCool -->|"affects"| IGBT
+  FWinding -->|"affects"| Winding

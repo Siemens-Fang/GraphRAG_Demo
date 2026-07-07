@@ -1,0 +1,398 @@
+{
+  "question": "Position sensor failure detection and mitigation",
+  "matched_node": {
+    "node_id": "FM_POSITION_SENSOR_FAILURE",
+    "label": "Position Sensor Failure",
+    "node_type": "FailureMode",
+    "description": "Failure mode: Position Sensor Failure.",
+    "confidence": "simulated",
+    "source_ids": "SRC_STEP2_WP5_MODEL;SRC_STEP2_A3_POSITION_SENSOR"
+  },
+  "matched_terms": [
+    "failure",
+    "position",
+    "rotor",
+    "sensor"
+  ],
+  "answer": "Matched graph node: Position Sensor Failure [simulated].\nQuestion: Position sensor failure detection and mitigation\nDetection path: Non-Zero Average Line Current Detection.\nEffect path: Inverter Pair Shutoff.\nMitigation path: Inverter Isolation and Shutoff.\nFMEA candidate: Position Sensor Pair / Rotor Target | Position sensor failure | RPN=140 | confidence=simulated_plus_observed.\nEvidence used: Demo: Synthetic FMEA assumptions (Expanded demo) | Step2: A3 Angle Sensor Investigation RevB (Slides 12-16) | Step2: WP5 Modeling Report (Slides 3-98) | Step1: CN-0000958484 Proposal (Slides 7-22).",
+  "graph_paths": [
+    {
+      "source": "Position Sensing Subsystem",
+      "relation": "part_of",
+      "target": "IWM System",
+      "confidence": "observed"
+    },
+    {
+      "source": "Position Sensor Pair",
+      "relation": "part_of",
+      "target": "Position Sensing Subsystem",
+      "confidence": "observed_presumed"
+    },
+    {
+      "source": "64-Tooth Magnetic Target",
+      "relation": "part_of",
+      "target": "Position Sensing Subsystem",
+      "confidence": "observed"
+    },
+    {
+      "source": "Position Sensor Pair",
+      "relation": "measures",
+      "target": "64-Tooth Magnetic Target",
+      "confidence": "observed_presumed"
+    },
+    {
+      "source": "Position Sensing Subsystem",
+      "relation": "has_function",
+      "target": "Estimate Rotor Position",
+      "confidence": "observed_presumed"
+    },
+    {
+      "source": "PCB Safety Logic",
+      "relation": "controls",
+      "target": "Control Torque",
+      "confidence": "simulated"
+    },
+    {
+      "source": "Position Sensor Failure",
+      "relation": "affects",
+      "target": "Position Sensor Pair",
+      "confidence": "simulated"
+    },
+    {
+      "source": "Position Sensor Failure",
+      "relation": "caused_by",
+      "target": "Signal Loss or Corruption",
+      "confidence": "synthetic_demo"
+    },
+    {
+      "source": "Position Sensor Failure",
+      "relation": "causes_effect",
+      "target": "Inverter Pair Shutoff",
+      "confidence": "simulated"
+    },
+    {
+      "source": "Position Sensor Failure",
+      "relation": "detected_by",
+      "target": "Non-Zero Average Line Current Detection",
+      "confidence": "simulated"
+    },
+    {
+      "source": "Position Sensor Failure",
+      "relation": "mitigated_by",
+      "target": "Inverter Isolation and Shutoff",
+      "confidence": "simulated"
+    },
+    {
+      "source": "Non-Zero Average Line Current Detection",
+      "relation": "implemented_in",
+      "target": "PCB Safety Logic",
+      "confidence": "simulated"
+    },
+    {
+      "source": "Non-Zero Average Line Current Detection",
+      "relation": "triggers",
+      "target": "Inverter Isolation and Shutoff",
+      "confidence": "simulated"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "CAUSE_SIGNAL_LOSS_OR_CORRUPTION",
+      "label": "Signal Loss or Corruption",
+      "node_type": "FailureCause",
+      "description": "Cause: Signal Loss or Corruption.",
+      "confidence": "synthetic_demo",
+      "source_ids": "SRC_SYNTH_FMEA_ASSUMPTIONS"
+    },
+    {
+      "node_id": "COMP_MAG_TARGET",
+      "label": "64-Tooth Magnetic Target",
+      "node_type": "Component",
+      "description": "64-Tooth Magnetic Target from IWM investigation.",
+      "confidence": "observed",
+      "source_ids": "SRC_STEP2_A3_POSITION_SENSOR"
+    },
+    {
+      "node_id": "COMP_PCB_LOGIC",
+      "label": "PCB Safety Logic",
+      "node_type": "ControlLogic",
+      "description": "PCB Safety Logic from IWM investigation.",
+      "confidence": "simulated",
+      "source_ids": "SRC_STEP2_WP5_MODEL"
+    },
+    {
+      "node_id": "COMP_POS_SENSOR",
+      "label": "Position Sensor Pair",
+      "node_type": "Component",
+      "description": "Position Sensor Pair from IWM investigation.",
+      "confidence": "observed",
+      "source_ids": "SRC_STEP2_A3_POSITION_SENSOR"
+    },
+    {
+      "node_id": "DETECT_NONZERO_AVG_CURRENT",
+      "label": "Non-Zero Average Line Current Detection",
+      "node_type": "DetectionMethod",
+      "description": "Detection method: Non-Zero Average Line Current Detection.",
+      "confidence": "simulated",
+      "source_ids": "SRC_STEP2_WP5_MODEL"
+    },
+    {
+      "node_id": "EFFECT_INVERTER_PAIR_SHUTOFF",
+      "label": "Inverter Pair Shutoff",
+      "node_type": "FailureEffect",
+      "description": "Effect: Inverter Pair Shutoff.",
+      "confidence": "simulated",
+      "source_ids": "SRC_STEP2_WP5_MODEL"
+    },
+    {
+      "node_id": "FM_POSITION_SENSOR_FAILURE",
+      "label": "Position Sensor Failure",
+      "node_type": "FailureMode",
+      "description": "Failure mode: Position Sensor Failure.",
+      "confidence": "simulated",
+      "source_ids": "SRC_STEP2_WP5_MODEL;SRC_STEP2_A3_POSITION_SENSOR"
+    },
+    {
+      "node_id": "FUNC_CONTROL_TORQUE",
+      "label": "Control Torque",
+      "node_type": "Function",
+      "description": "Function: Control Torque.",
+      "confidence": "observed",
+      "source_ids": "SRC_STEP2_WP5_MODEL"
+    },
+    {
+      "node_id": "FUNC_ESTIMATE_ROTOR_POSITION",
+      "label": "Estimate Rotor Position",
+      "node_type": "Function",
+      "description": "Function: Estimate Rotor Position.",
+      "confidence": "observed",
+      "source_ids": "SRC_STEP2_WP5_MODEL"
+    },
+    {
+      "node_id": "MITIGATE_INVERTER_SHUTOFF",
+      "label": "Inverter Isolation and Shutoff",
+      "node_type": "Mitigation",
+      "description": "Mitigation: Inverter Isolation and Shutoff.",
+      "confidence": "simulated",
+      "source_ids": "SRC_STEP2_WP5_MODEL"
+    },
+    {
+      "node_id": "SUBSYS_POSITION",
+      "label": "Position Sensing Subsystem",
+      "node_type": "Subsystem",
+      "description": "Sensor pair and magnetic target.",
+      "confidence": "observed_presumed",
+      "source_ids": "SRC_STEP2_A3_POSITION_SENSOR"
+    },
+    {
+      "node_id": "SYS_IWM",
+      "label": "IWM System",
+      "node_type": "System",
+      "description": "Protean-style in-wheel motor system.",
+      "confidence": "observed",
+      "source_ids": "SRC_STEP1_PROPOSAL;SRC_STEP2_PROPOSAL"
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "E006",
+      "source": "SUBSYS_POSITION",
+      "target": "SYS_IWM",
+      "relation": "part_of",
+      "description": "SUBSYS_POSITION belongs to IWM system.",
+      "confidence": "observed",
+      "source_ids": "SRC_STEP1_PROPOSAL;SRC_STEP2_PROPOSAL"
+    },
+    {
+      "edge_id": "E045",
+      "source": "COMP_POS_SENSOR",
+      "target": "SUBSYS_POSITION",
+      "relation": "part_of",
+      "description": "Position sensor belongs to position subsystem.",
+      "confidence": "observed_presumed",
+      "source_ids": "SRC_STEP2_A3_POSITION_SENSOR"
+    },
+    {
+      "edge_id": "E046",
+      "source": "COMP_MAG_TARGET",
+      "target": "SUBSYS_POSITION",
+      "relation": "part_of",
+      "description": "Magnetic target belongs to position subsystem.",
+      "confidence": "observed",
+      "source_ids": "SRC_STEP2_A3_POSITION_SENSOR"
+    },
+    {
+      "edge_id": "E047",
+      "source": "COMP_POS_SENSOR",
+      "target": "COMP_MAG_TARGET",
+      "relation": "measures",
+      "description": "Sensor pair reads 64-tooth target.",
+      "confidence": "observed_presumed",
+      "source_ids": "SRC_STEP2_A3_POSITION_SENSOR"
+    },
+    {
+      "edge_id": "E048",
+      "source": "SUBSYS_POSITION",
+      "target": "FUNC_ESTIMATE_ROTOR_POSITION",
+      "relation": "has_function",
+      "description": "Position subsystem estimates rotor position.",
+      "confidence": "observed_presumed",
+      "source_ids": "SRC_STEP2_A3_POSITION_SENSOR"
+    },
+    {
+      "edge_id": "E060",
+      "source": "COMP_PCB_LOGIC",
+      "target": "FUNC_CONTROL_TORQUE",
+      "relation": "controls",
+      "description": "PCB logic controls inverter current loops.",
+      "confidence": "simulated",
+      "source_ids": "SRC_STEP2_WP5_MODEL"
+    },
+    {
+      "edge_id": "E069",
+      "source": "FM_POSITION_SENSOR_FAILURE",
+      "target": "COMP_POS_SENSOR",
+      "relation": "affects",
+      "description": "FM_POSITION_SENSOR_FAILURE affects COMP_POS_SENSOR.",
+      "confidence": "simulated",
+      "source_ids": "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+    },
+    {
+      "edge_id": "E070",
+      "source": "FM_POSITION_SENSOR_FAILURE",
+      "target": "CAUSE_SIGNAL_LOSS_OR_CORRUPTION",
+      "relation": "caused_by",
+      "description": "FM_POSITION_SENSOR_FAILURE is caused by CAUSE_SIGNAL_LOSS_OR_CORRUPTION.",
+      "confidence": "synthetic_demo",
+      "source_ids": "SRC_SYNTH_FMEA_ASSUMPTIONS"
+    },
+    {
+      "edge_id": "E071",
+      "source": "FM_POSITION_SENSOR_FAILURE",
+      "target": "EFFECT_INVERTER_PAIR_SHUTOFF",
+      "relation": "causes_effect",
+      "description": "FM_POSITION_SENSOR_FAILURE causes EFFECT_INVERTER_PAIR_SHUTOFF.",
+      "confidence": "simulated",
+      "source_ids": "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+    },
+    {
+      "edge_id": "E072",
+      "source": "FM_POSITION_SENSOR_FAILURE",
+      "target": "DETECT_NONZERO_AVG_CURRENT",
+      "relation": "detected_by",
+      "description": "FM_POSITION_SENSOR_FAILURE is detected by DETECT_NONZERO_AVG_CURRENT.",
+      "confidence": "simulated",
+      "source_ids": "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+    },
+    {
+      "edge_id": "E073",
+      "source": "FM_POSITION_SENSOR_FAILURE",
+      "target": "MITIGATE_INVERTER_SHUTOFF",
+      "relation": "mitigated_by",
+      "description": "FM_POSITION_SENSOR_FAILURE is mitigated by MITIGATE_INVERTER_SHUTOFF.",
+      "confidence": "simulated",
+      "source_ids": "SRC_STEP2_WP5_MODEL;SRC_STEP2_A4_COOLING;SRC_STEP2_A5_CONNECTORS"
+    },
+    {
+      "edge_id": "E114",
+      "source": "DETECT_NONZERO_AVG_CURRENT",
+      "target": "COMP_PCB_LOGIC",
+      "relation": "implemented_in",
+      "description": "DETECT_NONZERO_AVG_CURRENT is implemented in PCB logic.",
+      "confidence": "simulated",
+      "source_ids": "SRC_STEP2_WP5_MODEL"
+    },
+    {
+      "edge_id": "E115",
+      "source": "DETECT_NONZERO_AVG_CURRENT",
+      "target": "MITIGATE_INVERTER_SHUTOFF",
+      "relation": "triggers",
+      "description": "DETECT_NONZERO_AVG_CURRENT triggers shutoff.",
+      "confidence": "simulated",
+      "source_ids": "SRC_STEP2_WP5_MODEL"
+    }
+  ],
+  "evidence": [
+    {
+      "source_id": "SRC_SYNTH_FMEA_ASSUMPTIONS",
+      "project": "Demo",
+      "document": "Synthetic FMEA assumptions",
+      "location": "Expanded demo",
+      "evidence_summary": "Demo-only FMEA ratings, causes, effects, and actions.",
+      "confidence": "synthetic_demo"
+    },
+    {
+      "source_id": "SRC_STEP2_A3_POSITION_SENSOR",
+      "project": "Step2",
+      "document": "A3 Angle Sensor Investigation RevB",
+      "location": "Slides 12-16",
+      "evidence_summary": "Two sensor boxes and a 64-tooth magnetic target were found.",
+      "confidence": "observed_presumed"
+    },
+    {
+      "source_id": "SRC_STEP2_WP5_MODEL",
+      "project": "Step2",
+      "document": "WP5 Modeling Report",
+      "location": "Slides 3-98",
+      "evidence_summary": "Amesim modeled 4-inverter and 1-inverter systems with six failure cases and safety logic.",
+      "confidence": "simulated"
+    },
+    {
+      "source_id": "SRC_STEP1_PROPOSAL",
+      "project": "Step1",
+      "document": "CN-0000958484 Proposal",
+      "location": "Slides 7-22",
+      "evidence_summary": "Original scope covering WP1-WP6.",
+      "confidence": "observed"
+    },
+    {
+      "source_id": "SRC_STEP2_PROPOSAL",
+      "project": "Step2",
+      "document": "CN-0001078483 Proposal",
+      "location": "Slides 9-17",
+      "evidence_summary": "Step 2 scope covered WP4, WP5, and WP6.",
+      "confidence": "observed"
+    },
+    {
+      "source_id": "SRC_STEP2_A4_COOLING",
+      "project": "Step2",
+      "document": "A4 Cooling Circuit Analysis",
+      "location": "Slides 18-22",
+      "evidence_summary": "Two-lap coolant path directly cools IGBTs and cools stator core; capacitor is near cooling cavities.",
+      "confidence": "observed"
+    },
+    {
+      "source_id": "SRC_STEP2_A5_CONNECTORS",
+      "project": "Step2",
+      "document": "A5 Connectors and Dust/Water Proof",
+      "location": "Slides 3-8",
+      "evidence_summary": "Cooling connectors, air filter, lip ring, HV cable terminal, and LV connector were investigated.",
+      "confidence": "observed"
+    }
+  ],
+  "fmea_rows": [
+    {
+      "case_id": "CASE_POSITION_SENSOR",
+      "item": "Position Sensor Pair / Rotor Target",
+      "function": "Provide rotor position or speed information for torque control",
+      "failure_mode": "Position sensor failure",
+      "cause": "Signal loss, corrupted sine/cosine signal, implausible rotor position",
+      "effect": "Noisy current phase, torque disturbance, inverter 1 and 2 shutoff",
+      "detection": "Non-zero average line current, about 335 ms",
+      "mitigation": "Shut off inverter 1 and 2; redistribute torque",
+      "evidence_path": "Position sensor -> 64-tooth target -> failure -> non-zero average current -> shutoff",
+      "confidence": "simulated_plus_observed",
+      "s": "7",
+      "o": "4",
+      "d": "5",
+      "rpn": "140",
+      "synthetic_notes": "S/O/D and some FMEA fields are synthetic demo values."
+    }
+  ],
+  "confidence_summary": {
+    "synthetic_demo": 3,
+    "observed": 11,
+    "simulated": 13,
+    "observed_presumed": 5
+  }
+}

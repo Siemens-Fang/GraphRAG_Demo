@@ -1,0 +1,31 @@
+# Secrets / local configuration
+.env
+*.env
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / frontend
+node_modules/
+**/node_modules/
+**/.vite-temp/
+
+# IDE / local metadata
+.idea/
+.vscode/
+
+# Generated build outputs
+**/dist/
+
+# Generated runtime outputs
+outputs/iwm_graph_rag_pipeline/output/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+Thumbs.db

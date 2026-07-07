@@ -1,0 +1,1924 @@
+﻿{
+    "question":  "",
+    "matched_node":  {
+                         "node_id":  "SYS_IWM",
+                         "label":  "IWM System",
+                         "node_type":  "System",
+                         "description":  "Protean-style in-wheel motor system.",
+                         "confidence":  "observed",
+                         "source_ids":  "SRC_STEP1_PROPOSAL;SRC_STEP2_PROPOSAL"
+                     },
+    "matched_terms":  [
+
+                      ],
+    "answer":  "",
+    "graph_paths":  [
+
+                    ],
+    "nodes":  [
+                  {
+                      "node_id":  "SYS_IWM",
+                      "label":  "IWM System",
+                      "node_type":  "System",
+                      "description":  "Protean-style in-wheel motor system.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP1_PROPOSAL;SRC_STEP2_PROPOSAL"
+                  },
+                  {
+                      "node_id":  "SUBSYS_DRIVE",
+                      "label":  "Electric Drive Subsystem",
+                      "node_type":  "Subsystem",
+                      "description":  "Motor, inverter, controller, sensors, and torque control.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "SUBSYS_MOTOR",
+                      "label":  "Motor Subsystem",
+                      "node_type":  "Subsystem",
+                      "description":  "Rotor, stator, windings, and electromagnetic conversion.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP1_WP1_EXEC;SRC_STEP2_WP4_REPORT"
+                  },
+                  {
+                      "node_id":  "SUBSYS_INVERTER",
+                      "label":  "Four-Inverter Subsystem",
+                      "node_type":  "Subsystem",
+                      "description":  "Four-inverter architecture.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP1_WP2_EXEC;SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "SUBSYS_PCB",
+                      "label":  "PCB Subsystem",
+                      "node_type":  "Subsystem",
+                      "description":  "Controller and power board structure.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP1_WP2_EXEC"
+                  },
+                  {
+                      "node_id":  "SUBSYS_COOLING",
+                      "label":  "Cooling Subsystem",
+                      "node_type":  "Subsystem",
+                      "description":  "Two-lap coolant architecture.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_A4_COOLING;SRC_STEP2_3OPL"
+                  },
+                  {
+                      "node_id":  "SUBSYS_POSITION",
+                      "label":  "Position Sensing Subsystem",
+                      "node_type":  "Subsystem",
+                      "description":  "Sensor pair and magnetic target.",
+                      "confidence":  "observed_presumed",
+                      "source_ids":  "SRC_STEP2_A3_POSITION_SENSOR"
+                  },
+                  {
+                      "node_id":  "SUBSYS_CONNECTOR_SEAL",
+                      "label":  "Connector and Sealing Subsystem",
+                      "node_type":  "Subsystem",
+                      "description":  "Connectors, cable gland, air vent, and sealing.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_A5_CONNECTORS"
+                  },
+                  {
+                      "node_id":  "COMP_CONTROLLER_BOARD",
+                      "label":  "Controller Board",
+                      "node_type":  "Component",
+                      "description":  "Controller Board from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP1_WP2_EXEC;SRC_STEP2_A2_CONNECTION"
+                  },
+                  {
+                      "node_id":  "COMP_POWER_BOARD",
+                      "label":  "Power Board",
+                      "node_type":  "Component",
+                      "description":  "Power Board from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP1_WP2_EXEC;SRC_STEP2_A2_CONNECTION"
+                  },
+                  {
+                      "node_id":  "COMP_MCU",
+                      "label":  "Texas Instruments TMS570 MCU",
+                      "node_type":  "Component",
+                      "description":  "Texas Instruments TMS570 MCU from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP1_WP2_EXEC"
+                  },
+                  {
+                      "node_id":  "COMP_FPGA",
+                      "label":  "FPGA / Programmable Logic",
+                      "node_type":  "Component",
+                      "description":  "FPGA / Programmable Logic from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP1_WP2_EXEC"
+                  },
+                  {
+                      "node_id":  "COMP_GATE_DRIVER",
+                      "label":  "Broadcom ACPL-32JT Gate Driver",
+                      "node_type":  "Component",
+                      "description":  "Broadcom ACPL-32JT Gate Driver from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP1_WP2_EXEC"
+                  },
+                  {
+                      "node_id":  "COMP_IGBT",
+                      "label":  "IGBT",
+                      "node_type":  "Component",
+                      "description":  "IGBT from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP1_WP2_EXEC"
+                  },
+                  {
+                      "node_id":  "COMP_CURRENT_SENSOR",
+                      "label":  "Allegro A1366 Current Sensor",
+                      "node_type":  "Component",
+                      "description":  "Allegro A1366 Current Sensor from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP1_WP2_EXEC"
+                  },
+                  {
+                      "node_id":  "COMP_CAPACITOR",
+                      "label":  "Capacitor Ring",
+                      "node_type":  "Component",
+                      "description":  "Capacitor Ring from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP1_WP1_EXEC;SRC_STEP2_A4_COOLING"
+                  },
+                  {
+                      "node_id":  "COMP_DISCHARGE_RESISTOR",
+                      "label":  "Discharge Resistor",
+                      "node_type":  "Component",
+                      "description":  "Discharge Resistor from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP1_WP1_EXEC"
+                  },
+                  {
+                      "node_id":  "COMP_STATOR",
+                      "label":  "Stator",
+                      "node_type":  "Component",
+                      "description":  "Stator from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_WP4_REPORT"
+                  },
+                  {
+                      "node_id":  "COMP_ROTOR",
+                      "label":  "Rotor",
+                      "node_type":  "Component",
+                      "description":  "Rotor from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_WP4_REPORT"
+                  },
+                  {
+                      "node_id":  "COMP_STATOR_CORE",
+                      "label":  "Stator Core",
+                      "node_type":  "Component",
+                      "description":  "Stator Core from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_A4_COOLING;SRC_STEP2_B1_B3_WINDING_STRUCTURE"
+                  },
+                  {
+                      "node_id":  "COMP_WINDING_SUBASM",
+                      "label":  "Winding Subassembly",
+                      "node_type":  "Component",
+                      "description":  "Winding Subassembly from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_B1_B3_WINDING_STRUCTURE"
+                  },
+                  {
+                      "node_id":  "COMP_COPPER_WINDING",
+                      "label":  "Copper Winding",
+                      "node_type":  "Component",
+                      "description":  "Copper Winding from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_B4_WINDING_SPEC"
+                  },
+                  {
+                      "node_id":  "COMP_PPS_GUIDE",
+                      "label":  "PPS Plastic Guide",
+                      "node_type":  "Component",
+                      "description":  "PPS Plastic Guide from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_B1_B3_WINDING_STRUCTURE"
+                  },
+                  {
+                      "node_id":  "COMP_WIRE_INSULATION",
+                      "label":  "Wire Insulation",
+                      "node_type":  "Component",
+                      "description":  "Wire Insulation from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_B1_B3_WINDING_STRUCTURE"
+                  },
+                  {
+                      "node_id":  "COMP_OVERMOLD",
+                      "label":  "Over-Molded Plastic",
+                      "node_type":  "Component",
+                      "description":  "Over-Molded Plastic from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_B1_B3_WINDING_STRUCTURE"
+                  },
+                  {
+                      "node_id":  "COMP_SLOT",
+                      "label":  "Stator Slot",
+                      "node_type":  "Component",
+                      "description":  "Stator Slot from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_B5_SLOT"
+                  },
+                  {
+                      "node_id":  "COMP_BUSBAR",
+                      "label":  "UVW Busbar / Junction Bar",
+                      "node_type":  "Component",
+                      "description":  "UVW Busbar / Junction Bar from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_B6_B8_PHASE_PATH"
+                  },
+                  {
+                      "node_id":  "COMP_NEUTRAL_BAR",
+                      "label":  "Neutral Junction Bar",
+                      "node_type":  "Component",
+                      "description":  "Neutral Junction Bar from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_B6_B8_PHASE_PATH"
+                  },
+                  {
+                      "node_id":  "COMP_COOLANT_L_LAP",
+                      "label":  "L-Shaped Coolant Lap",
+                      "node_type":  "Component",
+                      "description":  "L-Shaped Coolant Lap from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_A4_COOLING;SRC_STEP2_3OPL"
+                  },
+                  {
+                      "node_id":  "COMP_COOLANT_I_LAP",
+                      "label":  "I-Shaped Coolant Lap",
+                      "node_type":  "Component",
+                      "description":  "I-Shaped Coolant Lap from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_A4_COOLING;SRC_STEP2_3OPL"
+                  },
+                  {
+                      "node_id":  "COMP_COOLING_CONNECTOR",
+                      "label":  "Cooling Connector",
+                      "node_type":  "Component",
+                      "description":  "Cooling Connector from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_A5_CONNECTORS"
+                  },
+                  {
+                      "node_id":  "COMP_LIP_RING",
+                      "label":  "Lip Ring",
+                      "node_type":  "Component",
+                      "description":  "Lip Ring from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_A5_CONNECTORS"
+                  },
+                  {
+                      "node_id":  "COMP_AIR_FILTER",
+                      "label":  "Air Vent / Filter",
+                      "node_type":  "Component",
+                      "description":  "Air Vent / Filter from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_A5_CONNECTORS"
+                  },
+                  {
+                      "node_id":  "COMP_HV_CABLE",
+                      "label":  "HV Cable and Terminal Nuts",
+                      "node_type":  "Component",
+                      "description":  "HV Cable and Terminal Nuts from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_A5_CONNECTORS"
+                  },
+                  {
+                      "node_id":  "COMP_LV_CONNECTOR",
+                      "label":  "14-Pin Low-Voltage Connector",
+                      "node_type":  "Component",
+                      "description":  "14-Pin Low-Voltage Connector from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_A5_CONNECTORS"
+                  },
+                  {
+                      "node_id":  "COMP_SPLINE",
+                      "label":  "Hub Spline",
+                      "node_type":  "Component",
+                      "description":  "Hub Spline from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_A6_SPLINE"
+                  },
+                  {
+                      "node_id":  "COMP_POS_SENSOR",
+                      "label":  "Position Sensor Pair",
+                      "node_type":  "Component",
+                      "description":  "Position Sensor Pair from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_A3_POSITION_SENSOR"
+                  },
+                  {
+                      "node_id":  "COMP_MAG_TARGET",
+                      "label":  "64-Tooth Magnetic Target",
+                      "node_type":  "Component",
+                      "description":  "64-Tooth Magnetic Target from IWM investigation.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_A3_POSITION_SENSOR"
+                  },
+                  {
+                      "node_id":  "COMP_TCU",
+                      "label":  "Torque Control Unit",
+                      "node_type":  "ControlLogic",
+                      "description":  "Torque Control Unit from IWM investigation.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "COMP_PCB_LOGIC",
+                      "label":  "PCB Safety Logic",
+                      "node_type":  "ControlLogic",
+                      "description":  "PCB Safety Logic from IWM investigation.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "DESIGN_GEL",
+                      "label":  "PCB Gel Protection",
+                      "node_type":  "DesignFeature",
+                      "description":  "PCB Gel Protection design feature.",
+                      "confidence":  "observed_presumed",
+                      "source_ids":  "SRC_STEP1_WP2_EXEC"
+                  },
+                  {
+                      "node_id":  "DESIGN_GLUE",
+                      "label":  "PCB Glue Fixing",
+                      "node_type":  "DesignFeature",
+                      "description":  "PCB Glue Fixing design feature.",
+                      "confidence":  "observed_presumed",
+                      "source_ids":  "SRC_STEP1_WP2_EXEC"
+                  },
+                  {
+                      "node_id":  "DESIGN_REDUNDANT_BOARDS",
+                      "label":  "Left/Right Board Redundancy",
+                      "node_type":  "DesignFeature",
+                      "description":  "Left/Right Board Redundancy design feature.",
+                      "confidence":  "observed_presumed",
+                      "source_ids":  "SRC_STEP1_WP2_EXEC;SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "DESIGN_DUAL_LOCKSTEP",
+                      "label":  "Dual Lock-Step MCU",
+                      "node_type":  "DesignFeature",
+                      "description":  "Dual Lock-Step MCU design feature.",
+                      "confidence":  "observed_presumed",
+                      "source_ids":  "SRC_STEP1_WP2_EXEC"
+                  },
+                  {
+                      "node_id":  "PARAM_POLE_PAIRS",
+                      "label":  "32 Pole Pairs / 64 Poles",
+                      "node_type":  "MeasuredParameter",
+                      "description":  "32 Pole Pairs / 64 Poles measured or observed parameter.",
+                      "confidence":  "measured",
+                      "source_ids":  "SRC_STEP1_WP1_EXEC"
+                  },
+                  {
+                      "node_id":  "PARAM_RESISTANCE",
+                      "label":  "Inter-Phase Resistance 218 mOhm",
+                      "node_type":  "MeasuredParameter",
+                      "description":  "Inter-Phase Resistance 218 mOhm measured or observed parameter.",
+                      "confidence":  "measured",
+                      "source_ids":  "SRC_STEP1_WP1_EXEC"
+                  },
+                  {
+                      "node_id":  "PARAM_INDUCTANCE",
+                      "label":  "Coil Inductance 1.1-1.5 mH",
+                      "node_type":  "MeasuredParameter",
+                      "description":  "Coil Inductance 1.1-1.5 mH measured or observed parameter.",
+                      "confidence":  "measured",
+                      "source_ids":  "SRC_STEP1_WP1_EXEC"
+                  },
+                  {
+                      "node_id":  "PARAM_UW_IMBALANCE",
+                      "label":  "UW Inductance Imbalance",
+                      "node_type":  "MeasuredParameter",
+                      "description":  "UW Inductance Imbalance measured or observed parameter.",
+                      "confidence":  "measured",
+                      "source_ids":  "SRC_STEP1_WP1_EXEC;SRC_STEP2_A1_INDUCTANCE;SRC_STEP2_3OPL"
+                  },
+                  {
+                      "node_id":  "PARAM_CAP_VALUE",
+                      "label":  "Capacitor 210.84 uF",
+                      "node_type":  "MeasuredParameter",
+                      "description":  "Capacitor 210.84 uF measured or observed parameter.",
+                      "confidence":  "measured",
+                      "source_ids":  "SRC_STEP1_WP1_EXEC"
+                  },
+                  {
+                      "node_id":  "PARAM_SLOT_DIM",
+                      "label":  "Slot Dimensions",
+                      "node_type":  "MeasuredParameter",
+                      "description":  "Slot Dimensions measured or observed parameter.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_B5_SLOT"
+                  },
+                  {
+                      "node_id":  "PARAM_WINDING_TURNS",
+                      "label":  "32 Turns per Coil",
+                      "node_type":  "MeasuredParameter",
+                      "description":  "32 Turns per Coil measured or observed parameter.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_B4_WINDING_SPEC"
+                  },
+                  {
+                      "node_id":  "PARAM_WIRE_DIAMETER",
+                      "label":  "Wire Diameter 1.4 mm",
+                      "node_type":  "MeasuredParameter",
+                      "description":  "Wire Diameter 1.4 mm measured or observed parameter.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_B4_WINDING_SPEC"
+                  },
+                  {
+                      "node_id":  "PARAM_COOLING_LAPS",
+                      "label":  "Two-Lap Cooling Path",
+                      "node_type":  "MeasuredParameter",
+                      "description":  "Two-Lap Cooling Path measured or observed parameter.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_A4_COOLING;SRC_STEP2_3OPL"
+                  },
+                  {
+                      "node_id":  "FUNC_SWITCH_PHASE_CURRENT",
+                      "label":  "Switch Phase Current",
+                      "node_type":  "Function",
+                      "description":  "Function: Switch Phase Current.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "FUNC_CONTROL_TORQUE",
+                      "label":  "Control Torque",
+                      "node_type":  "Function",
+                      "description":  "Function: Control Torque.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "FUNC_REMOVE_HEAT",
+                      "label":  "Remove Heat",
+                      "node_type":  "Function",
+                      "description":  "Function: Remove Heat.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "FUNC_ESTIMATE_ROTOR_POSITION",
+                      "label":  "Estimate Rotor Position",
+                      "node_type":  "Function",
+                      "description":  "Function: Estimate Rotor Position.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "FUNC_MEASURE_PHASE_CURRENT",
+                      "label":  "Measure Phase Current",
+                      "node_type":  "Function",
+                      "description":  "Function: Measure Phase Current.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "FUNC_INSULATE_WINDINGS",
+                      "label":  "Insulate Windings",
+                      "node_type":  "Function",
+                      "description":  "Function: Insulate Windings.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "FUNC_SEAL_AGAINST_DUST_AND_WATER",
+                      "label":  "Seal Against Dust and Water",
+                      "node_type":  "Function",
+                      "description":  "Function: Seal Against Dust and Water.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "FUNC_CONTINUE_TORQUE_CONTROL",
+                      "label":  "Continue Torque Control",
+                      "node_type":  "Function",
+                      "description":  "Function: Continue Torque Control.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "DETECT_CURRENT_DEVIATION",
+                      "label":  "Current Target Deviation Detection",
+                      "node_type":  "DetectionMethod",
+                      "description":  "Detection method: Current Target Deviation Detection.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "DETECT_INVERTER_DISCREPANCY",
+                      "label":  "Inverter Current Discrepancy Detection",
+                      "node_type":  "DetectionMethod",
+                      "description":  "Detection method: Inverter Current Discrepancy Detection.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "DETECT_NONZERO_AVG_CURRENT",
+                      "label":  "Non-Zero Average Line Current Detection",
+                      "node_type":  "DetectionMethod",
+                      "description":  "Detection method: Non-Zero Average Line Current Detection.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "DETECT_PEAK_CURRENT",
+                      "label":  "Peak Current Detection",
+                      "node_type":  "DetectionMethod",
+                      "description":  "Detection method: Peak Current Detection.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "DETECT_TEMP_RISE",
+                      "label":  "Temperature or Thermal Proxy Detection",
+                      "node_type":  "DetectionMethod",
+                      "description":  "Detection method: Temperature or Thermal Proxy Detection.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "node_id":  "MITIGATE_DIRECT_COOLING",
+                      "label":  "Direct IGBT Cooling Architecture",
+                      "node_type":  "Mitigation",
+                      "description":  "Mitigation: Direct IGBT Cooling Architecture.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_A4_COOLING"
+                  },
+                  {
+                      "node_id":  "MITIGATE_INVERTER_SHUTOFF",
+                      "label":  "Inverter Isolation and Shutoff",
+                      "node_type":  "Mitigation",
+                      "description":  "Mitigation: Inverter Isolation and Shutoff.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "MITIGATE_TORQUE_REDIST",
+                      "label":  "Torque Redistribution Across Active Inverters",
+                      "node_type":  "Mitigation",
+                      "description":  "Mitigation: Torque Redistribution Across Active Inverters.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "MITIGATE_REDUNDANCY",
+                      "label":  "Four-Inverter Redundancy",
+                      "node_type":  "Mitigation",
+                      "description":  "Mitigation: Four-Inverter Redundancy.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "MITIGATE_INSULATION",
+                      "label":  "Physical Insulation Stack",
+                      "node_type":  "Mitigation",
+                      "description":  "Mitigation: Physical Insulation Stack.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_B1_B3_WINDING_STRUCTURE"
+                  },
+                  {
+                      "node_id":  "MITIGATE_SEALING",
+                      "label":  "Dust/Water Sealing Architecture",
+                      "node_type":  "Mitigation",
+                      "description":  "Mitigation: Dust/Water Sealing Architecture.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_A5_CONNECTORS"
+                  },
+                  {
+                      "node_id":  "FM_IGBT_COOLING_FAILURE",
+                      "label":  "IGBT Cooling Failure",
+                      "node_type":  "FailureMode",
+                      "description":  "Failure mode: IGBT Cooling Failure.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_STEP2_A4_COOLING;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "node_id":  "FM_POSITION_SENSOR_FAILURE",
+                      "label":  "Position Sensor Failure",
+                      "node_type":  "FailureMode",
+                      "description":  "Failure mode: Position Sensor Failure.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_STEP2_A3_POSITION_SENSOR"
+                  },
+                  {
+                      "node_id":  "FM_CURRENT_SENSOR_FAILURE",
+                      "label":  "Current Sensor Failure",
+                      "node_type":  "FailureMode",
+                      "description":  "Failure mode: Current Sensor Failure.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_STEP1_WP2_EXEC"
+                  },
+                  {
+                      "node_id":  "FM_CONTROLLER_COMM_FAILURE",
+                      "label":  "Controller Communication Failure",
+                      "node_type":  "FailureMode",
+                      "description":  "Failure mode: Controller Communication Failure.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "FM_CONTROLLER_FAILURE",
+                      "label":  "Controller Failure",
+                      "node_type":  "FailureMode",
+                      "description":  "Failure mode: Controller Failure.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "FM_INVERTER_COMMAND_FAILURE",
+                      "label":  "Inverter Command Failure",
+                      "node_type":  "FailureMode",
+                      "description":  "Failure mode: Inverter Command Failure.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "FM_INVERTER_OPEN_CIRCUIT",
+                      "label":  "Inverter Open Circuit Failure",
+                      "node_type":  "FailureMode",
+                      "description":  "Failure mode: Inverter Open Circuit Failure.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "FM_WINDING_INSULATION_FAILURE",
+                      "label":  "Winding Insulation Failure",
+                      "node_type":  "FailureMode",
+                      "description":  "Failure mode: Winding Insulation Failure.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_STEP2_B1_B3_WINDING_STRUCTURE;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "node_id":  "FM_DUST_WATER_INGRESS",
+                      "label":  "Dust or Water Ingress",
+                      "node_type":  "FailureMode",
+                      "description":  "Failure mode: Dust or Water Ingress.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_STEP2_A5_CONNECTORS;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "node_id":  "FM_HV_TERMINAL_LOOSENING",
+                      "label":  "HV Terminal Loosening",
+                      "node_type":  "FailureMode",
+                      "description":  "Failure mode: HV Terminal Loosening.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_STEP2_A5_CONNECTORS;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "node_id":  "CAUSE_COOLANT_BLOCKAGE_OR_LEAKAGE",
+                      "label":  "Coolant Blockage or Leakage",
+                      "node_type":  "FailureCause",
+                      "description":  "Cause: Coolant Blockage or Leakage.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "node_id":  "CAUSE_SIGNAL_LOSS_OR_CORRUPTION",
+                      "label":  "Signal Loss or Corruption",
+                      "node_type":  "FailureCause",
+                      "description":  "Cause: Signal Loss or Corruption.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "node_id":  "CAUSE_INSULATION_DEGRADATION",
+                      "label":  "Insulation Degradation",
+                      "node_type":  "FailureCause",
+                      "description":  "Cause: Insulation Degradation.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "node_id":  "CAUSE_SEAL_OR_FILTER_DEGRADATION",
+                      "label":  "Seal or Filter Degradation",
+                      "node_type":  "FailureCause",
+                      "description":  "Cause: Seal or Filter Degradation.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "node_id":  "EFFECT_IGBT_OVERHEATING",
+                      "label":  "IGBT Overheating",
+                      "node_type":  "FailureEffect",
+                      "description":  "Effect: IGBT Overheating.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "node_id":  "EFFECT_TORQUE_DISTURBANCE",
+                      "label":  "Torque Disturbance",
+                      "node_type":  "FailureEffect",
+                      "description":  "Effect: Torque Disturbance.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "EFFECT_INVERTER_PAIR_SHUTOFF",
+                      "label":  "Inverter Pair Shutoff",
+                      "node_type":  "FailureEffect",
+                      "description":  "Effect: Inverter Pair Shutoff.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "EFFECT_SINGLE_INVERTER_SHUTOFF",
+                      "label":  "Single Inverter Shutoff",
+                      "node_type":  "FailureEffect",
+                      "description":  "Effect: Single Inverter Shutoff.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "EFFECT_MAINTAINED_TORQUE_CONTROL_CONTINUITY",
+                      "label":  "Maintained Torque Control Continuity",
+                      "node_type":  "FailureEffect",
+                      "description":  "Effect: Maintained Torque Control Continuity.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "EFFECT_TORQUE_CONTROL_FUNCTION_FAILURE",
+                      "label":  "Torque Control Function Failure",
+                      "node_type":  "FailureEffect",
+                      "description":  "Effect: Torque Control Function Failure.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "EFFECT_SHORT_CIRCUIT_OR_GROUND_FAULT",
+                      "label":  "Short Circuit or Ground Fault",
+                      "node_type":  "FailureEffect",
+                      "description":  "Effect: Short Circuit or Ground Fault.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "node_id":  "EFFECT_CORROSION_OR_CONTAMINATION",
+                      "label":  "Corrosion or Contamination",
+                      "node_type":  "FailureEffect",
+                      "description":  "Effect: Corrosion or Contamination.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "node_id":  "SIM_4INV_FAILURE_TEST",
+                      "label":  "4-Inverter Failure Test",
+                      "node_type":  "SimulationCase",
+                      "description":  "WP5 4-inverter failure simulation.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "node_id":  "SIM_1INV_FAILURE_TEST",
+                      "label":  "1-Inverter Failure Test",
+                      "node_type":  "SimulationCase",
+                      "description":  "WP5 1-inverter comparison simulation.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  }
+              ],
+    "edges":  [
+                  {
+                      "edge_id":  "E001",
+                      "source":  "SUBSYS_DRIVE",
+                      "target":  "SYS_IWM",
+                      "relation":  "part_of",
+                      "description":  "SUBSYS_DRIVE belongs to IWM system.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP1_PROPOSAL;SRC_STEP2_PROPOSAL"
+                  },
+                  {
+                      "edge_id":  "E002",
+                      "source":  "SUBSYS_MOTOR",
+                      "target":  "SYS_IWM",
+                      "relation":  "part_of",
+                      "description":  "SUBSYS_MOTOR belongs to IWM system.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP1_PROPOSAL;SRC_STEP2_PROPOSAL"
+                  },
+                  {
+                      "edge_id":  "E003",
+                      "source":  "SUBSYS_INVERTER",
+                      "target":  "SYS_IWM",
+                      "relation":  "part_of",
+                      "description":  "SUBSYS_INVERTER belongs to IWM system.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP1_PROPOSAL;SRC_STEP2_PROPOSAL"
+                  },
+                  {
+                      "edge_id":  "E004",
+                      "source":  "SUBSYS_PCB",
+                      "target":  "SYS_IWM",
+                      "relation":  "part_of",
+                      "description":  "SUBSYS_PCB belongs to IWM system.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP1_PROPOSAL;SRC_STEP2_PROPOSAL"
+                  },
+                  {
+                      "edge_id":  "E005",
+                      "source":  "SUBSYS_COOLING",
+                      "target":  "SYS_IWM",
+                      "relation":  "part_of",
+                      "description":  "SUBSYS_COOLING belongs to IWM system.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP1_PROPOSAL;SRC_STEP2_PROPOSAL"
+                  },
+                  {
+                      "edge_id":  "E006",
+                      "source":  "SUBSYS_POSITION",
+                      "target":  "SYS_IWM",
+                      "relation":  "part_of",
+                      "description":  "SUBSYS_POSITION belongs to IWM system.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP1_PROPOSAL;SRC_STEP2_PROPOSAL"
+                  },
+                  {
+                      "edge_id":  "E007",
+                      "source":  "SUBSYS_CONNECTOR_SEAL",
+                      "target":  "SYS_IWM",
+                      "relation":  "part_of",
+                      "description":  "SUBSYS_CONNECTOR_SEAL belongs to IWM system.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP1_PROPOSAL;SRC_STEP2_PROPOSAL"
+                  },
+                  {
+                      "edge_id":  "E008",
+                      "source":  "COMP_CONTROLLER_BOARD",
+                      "target":  "SUBSYS_PCB",
+                      "relation":  "part_of",
+                      "description":  "COMP_CONTROLLER_BOARD belongs to PCB subsystem.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP1_WP2_EXEC"
+                  },
+                  {
+                      "edge_id":  "E009",
+                      "source":  "COMP_POWER_BOARD",
+                      "target":  "SUBSYS_PCB",
+                      "relation":  "part_of",
+                      "description":  "COMP_POWER_BOARD belongs to PCB subsystem.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP1_WP2_EXEC"
+                  },
+                  {
+                      "edge_id":  "E010",
+                      "source":  "DESIGN_GEL",
+                      "target":  "SUBSYS_PCB",
+                      "relation":  "part_of",
+                      "description":  "DESIGN_GEL belongs to PCB subsystem.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP1_WP2_EXEC"
+                  },
+                  {
+                      "edge_id":  "E011",
+                      "source":  "DESIGN_GLUE",
+                      "target":  "SUBSYS_PCB",
+                      "relation":  "part_of",
+                      "description":  "DESIGN_GLUE belongs to PCB subsystem.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP1_WP2_EXEC"
+                  },
+                  {
+                      "edge_id":  "E012",
+                      "source":  "COMP_MCU",
+                      "target":  "COMP_FPGA",
+                      "relation":  "controls",
+                      "description":  "COMP_MCU controls or drives COMP_FPGA.",
+                      "confidence":  "observed_presumed",
+                      "source_ids":  "SRC_STEP1_WP2_EXEC;SRC_STEP2_A2_CONNECTION"
+                  },
+                  {
+                      "edge_id":  "E013",
+                      "source":  "COMP_FPGA",
+                      "target":  "COMP_GATE_DRIVER",
+                      "relation":  "controls",
+                      "description":  "COMP_FPGA controls or drives COMP_GATE_DRIVER.",
+                      "confidence":  "observed_presumed",
+                      "source_ids":  "SRC_STEP1_WP2_EXEC;SRC_STEP2_A2_CONNECTION"
+                  },
+                  {
+                      "edge_id":  "E014",
+                      "source":  "COMP_GATE_DRIVER",
+                      "target":  "COMP_IGBT",
+                      "relation":  "controls",
+                      "description":  "COMP_GATE_DRIVER controls or drives COMP_IGBT.",
+                      "confidence":  "observed_presumed",
+                      "source_ids":  "SRC_STEP1_WP2_EXEC;SRC_STEP2_A2_CONNECTION"
+                  },
+                  {
+                      "edge_id":  "E015",
+                      "source":  "COMP_IGBT",
+                      "target":  "FUNC_SWITCH_PHASE_CURRENT",
+                      "relation":  "has_function",
+                      "description":  "IGBT switches phase current.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP1_WP2_EXEC"
+                  },
+                  {
+                      "edge_id":  "E016",
+                      "source":  "COMP_CURRENT_SENSOR",
+                      "target":  "FUNC_MEASURE_PHASE_CURRENT",
+                      "relation":  "has_function",
+                      "description":  "Current sensor measures current.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP1_WP2_EXEC"
+                  },
+                  {
+                      "edge_id":  "E017",
+                      "source":  "COMP_CAPACITOR",
+                      "target":  "SUBSYS_INVERTER",
+                      "relation":  "part_of",
+                      "description":  "Capacitor ring supports inverter DC link.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP1_WP1_EXEC"
+                  },
+                  {
+                      "edge_id":  "E018",
+                      "source":  "COMP_DISCHARGE_RESISTOR",
+                      "target":  "COMP_CAPACITOR",
+                      "relation":  "connected_to",
+                      "description":  "Discharge resistor inferred from discharge behavior.",
+                      "confidence":  "measured_presumed",
+                      "source_ids":  "SRC_STEP1_WP1_EXEC"
+                  },
+                  {
+                      "edge_id":  "E019",
+                      "source":  "COMP_STATOR",
+                      "target":  "SUBSYS_MOTOR",
+                      "relation":  "part_of",
+                      "description":  "COMP_STATOR belongs to motor subsystem.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_WP4_REPORT"
+                  },
+                  {
+                      "edge_id":  "E020",
+                      "source":  "COMP_ROTOR",
+                      "target":  "SUBSYS_MOTOR",
+                      "relation":  "part_of",
+                      "description":  "COMP_ROTOR belongs to motor subsystem.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_WP4_REPORT"
+                  },
+                  {
+                      "edge_id":  "E021",
+                      "source":  "COMP_STATOR_CORE",
+                      "target":  "COMP_STATOR",
+                      "relation":  "part_of",
+                      "description":  "COMP_STATOR_CORE belongs to stator.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_B6_B8_PHASE_PATH"
+                  },
+                  {
+                      "edge_id":  "E022",
+                      "source":  "COMP_WINDING_SUBASM",
+                      "target":  "COMP_STATOR",
+                      "relation":  "part_of",
+                      "description":  "COMP_WINDING_SUBASM belongs to stator.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_B6_B8_PHASE_PATH"
+                  },
+                  {
+                      "edge_id":  "E023",
+                      "source":  "COMP_SLOT",
+                      "target":  "COMP_STATOR",
+                      "relation":  "part_of",
+                      "description":  "COMP_SLOT belongs to stator.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_B6_B8_PHASE_PATH"
+                  },
+                  {
+                      "edge_id":  "E024",
+                      "source":  "COMP_BUSBAR",
+                      "target":  "COMP_STATOR",
+                      "relation":  "part_of",
+                      "description":  "COMP_BUSBAR belongs to stator.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_B6_B8_PHASE_PATH"
+                  },
+                  {
+                      "edge_id":  "E025",
+                      "source":  "COMP_NEUTRAL_BAR",
+                      "target":  "COMP_STATOR",
+                      "relation":  "part_of",
+                      "description":  "COMP_NEUTRAL_BAR belongs to stator.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_B6_B8_PHASE_PATH"
+                  },
+                  {
+                      "edge_id":  "E026",
+                      "source":  "COMP_COPPER_WINDING",
+                      "target":  "COMP_WINDING_SUBASM",
+                      "relation":  "part_of",
+                      "description":  "Copper winding is part of winding assembly.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_B4_WINDING_SPEC"
+                  },
+                  {
+                      "edge_id":  "E027",
+                      "source":  "COMP_PPS_GUIDE",
+                      "target":  "COMP_WINDING_SUBASM",
+                      "relation":  "part_of",
+                      "description":  "PPS guide is part of winding assembly.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_B1_B3_WINDING_STRUCTURE"
+                  },
+                  {
+                      "edge_id":  "E028",
+                      "source":  "COMP_WIRE_INSULATION",
+                      "target":  "COMP_COPPER_WINDING",
+                      "relation":  "insulates",
+                      "description":  "Wire insulation covers copper winding.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_B1_B3_WINDING_STRUCTURE"
+                  },
+                  {
+                      "edge_id":  "E029",
+                      "source":  "COMP_PPS_GUIDE",
+                      "target":  "COMP_STATOR_CORE",
+                      "relation":  "insulates_from",
+                      "description":  "PPS guide isolates winding from core.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_B1_B3_WINDING_STRUCTURE"
+                  },
+                  {
+                      "edge_id":  "E030",
+                      "source":  "COMP_OVERMOLD",
+                      "target":  "COMP_WINDING_SUBASM",
+                      "relation":  "protects",
+                      "description":  "Overmold protects winding structure.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_B1_B3_WINDING_STRUCTURE"
+                  },
+                  {
+                      "edge_id":  "E031",
+                      "source":  "COMP_POWER_BOARD",
+                      "target":  "COMP_BUSBAR",
+                      "relation":  "connected_to",
+                      "description":  "Power board connects to U/V/W busbars.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_B6_B8_PHASE_PATH"
+                  },
+                  {
+                      "edge_id":  "E032",
+                      "source":  "COMP_BUSBAR",
+                      "target":  "COMP_WINDING_SUBASM",
+                      "relation":  "welded_to",
+                      "description":  "Windings are welded to busbars.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_B6_B8_PHASE_PATH"
+                  },
+                  {
+                      "edge_id":  "E033",
+                      "source":  "COMP_COOLANT_L_LAP",
+                      "target":  "SUBSYS_COOLING",
+                      "relation":  "part_of",
+                      "description":  "Lower lap belongs to cooling subsystem.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_A4_COOLING"
+                  },
+                  {
+                      "edge_id":  "E034",
+                      "source":  "COMP_COOLANT_I_LAP",
+                      "target":  "SUBSYS_COOLING",
+                      "relation":  "part_of",
+                      "description":  "Upper lap belongs to cooling subsystem.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_A4_COOLING"
+                  },
+                  {
+                      "edge_id":  "E035",
+                      "source":  "COMP_COOLANT_L_LAP",
+                      "target":  "COMP_IGBT",
+                      "relation":  "cools",
+                      "description":  "Lower L-shaped cavity cools IGBT.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_A4_COOLING;SRC_STEP2_3OPL"
+                  },
+                  {
+                      "edge_id":  "E036",
+                      "source":  "COMP_COOLANT_I_LAP",
+                      "target":  "COMP_STATOR_CORE",
+                      "relation":  "cools",
+                      "description":  "Upper I-shaped cavity cools stator core.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_A4_COOLING;SRC_STEP2_3OPL"
+                  },
+                  {
+                      "edge_id":  "E037",
+                      "source":  "COMP_COOLANT_I_LAP",
+                      "target":  "COMP_CAPACITOR",
+                      "relation":  "cools",
+                      "description":  "Capacitor likely benefits from nearby coolant cavities.",
+                      "confidence":  "observed_presumed",
+                      "source_ids":  "SRC_STEP2_A4_COOLING"
+                  },
+                  {
+                      "edge_id":  "E038",
+                      "source":  "SUBSYS_COOLING",
+                      "target":  "FUNC_REMOVE_HEAT",
+                      "relation":  "has_function",
+                      "description":  "Cooling removes heat.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_A4_COOLING"
+                  },
+                  {
+                      "edge_id":  "E039",
+                      "source":  "COMP_COOLING_CONNECTOR",
+                      "target":  "SUBSYS_CONNECTOR_SEAL",
+                      "relation":  "part_of",
+                      "description":  "COMP_COOLING_CONNECTOR belongs to connector/sealing subsystem.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_A5_CONNECTORS"
+                  },
+                  {
+                      "edge_id":  "E040",
+                      "source":  "COMP_LIP_RING",
+                      "target":  "SUBSYS_CONNECTOR_SEAL",
+                      "relation":  "part_of",
+                      "description":  "COMP_LIP_RING belongs to connector/sealing subsystem.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_A5_CONNECTORS"
+                  },
+                  {
+                      "edge_id":  "E041",
+                      "source":  "COMP_AIR_FILTER",
+                      "target":  "SUBSYS_CONNECTOR_SEAL",
+                      "relation":  "part_of",
+                      "description":  "COMP_AIR_FILTER belongs to connector/sealing subsystem.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_A5_CONNECTORS"
+                  },
+                  {
+                      "edge_id":  "E042",
+                      "source":  "COMP_HV_CABLE",
+                      "target":  "SUBSYS_CONNECTOR_SEAL",
+                      "relation":  "part_of",
+                      "description":  "COMP_HV_CABLE belongs to connector/sealing subsystem.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_A5_CONNECTORS"
+                  },
+                  {
+                      "edge_id":  "E043",
+                      "source":  "COMP_LV_CONNECTOR",
+                      "target":  "SUBSYS_CONNECTOR_SEAL",
+                      "relation":  "part_of",
+                      "description":  "COMP_LV_CONNECTOR belongs to connector/sealing subsystem.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_A5_CONNECTORS"
+                  },
+                  {
+                      "edge_id":  "E044",
+                      "source":  "SUBSYS_CONNECTOR_SEAL",
+                      "target":  "FUNC_SEAL_AGAINST_DUST_AND_WATER",
+                      "relation":  "has_function",
+                      "description":  "Connector/sealing subsystem seals against environment.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_A5_CONNECTORS"
+                  },
+                  {
+                      "edge_id":  "E045",
+                      "source":  "COMP_POS_SENSOR",
+                      "target":  "SUBSYS_POSITION",
+                      "relation":  "part_of",
+                      "description":  "Position sensor belongs to position subsystem.",
+                      "confidence":  "observed_presumed",
+                      "source_ids":  "SRC_STEP2_A3_POSITION_SENSOR"
+                  },
+                  {
+                      "edge_id":  "E046",
+                      "source":  "COMP_MAG_TARGET",
+                      "target":  "SUBSYS_POSITION",
+                      "relation":  "part_of",
+                      "description":  "Magnetic target belongs to position subsystem.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_A3_POSITION_SENSOR"
+                  },
+                  {
+                      "edge_id":  "E047",
+                      "source":  "COMP_POS_SENSOR",
+                      "target":  "COMP_MAG_TARGET",
+                      "relation":  "measures",
+                      "description":  "Sensor pair reads 64-tooth target.",
+                      "confidence":  "observed_presumed",
+                      "source_ids":  "SRC_STEP2_A3_POSITION_SENSOR"
+                  },
+                  {
+                      "edge_id":  "E048",
+                      "source":  "SUBSYS_POSITION",
+                      "target":  "FUNC_ESTIMATE_ROTOR_POSITION",
+                      "relation":  "has_function",
+                      "description":  "Position subsystem estimates rotor position.",
+                      "confidence":  "observed_presumed",
+                      "source_ids":  "SRC_STEP2_A3_POSITION_SENSOR"
+                  },
+                  {
+                      "edge_id":  "E049",
+                      "source":  "PARAM_POLE_PAIRS",
+                      "target":  "SUBSYS_MOTOR",
+                      "relation":  "parameter_of",
+                      "description":  "PARAM_POLE_PAIRS characterizes SUBSYS_MOTOR.",
+                      "confidence":  "measured",
+                      "source_ids":  "SRC_STEP1_WP1_EXEC;SRC_STEP2_B4_WINDING_SPEC;SRC_STEP2_B5_SLOT;SRC_STEP2_A4_COOLING"
+                  },
+                  {
+                      "edge_id":  "E050",
+                      "source":  "PARAM_RESISTANCE",
+                      "target":  "COMP_WINDING_SUBASM",
+                      "relation":  "parameter_of",
+                      "description":  "PARAM_RESISTANCE characterizes COMP_WINDING_SUBASM.",
+                      "confidence":  "measured",
+                      "source_ids":  "SRC_STEP1_WP1_EXEC;SRC_STEP2_B4_WINDING_SPEC;SRC_STEP2_B5_SLOT;SRC_STEP2_A4_COOLING"
+                  },
+                  {
+                      "edge_id":  "E051",
+                      "source":  "PARAM_INDUCTANCE",
+                      "target":  "COMP_WINDING_SUBASM",
+                      "relation":  "parameter_of",
+                      "description":  "PARAM_INDUCTANCE characterizes COMP_WINDING_SUBASM.",
+                      "confidence":  "measured",
+                      "source_ids":  "SRC_STEP1_WP1_EXEC;SRC_STEP2_B4_WINDING_SPEC;SRC_STEP2_B5_SLOT;SRC_STEP2_A4_COOLING"
+                  },
+                  {
+                      "edge_id":  "E052",
+                      "source":  "PARAM_UW_IMBALANCE",
+                      "target":  "PARAM_INDUCTANCE",
+                      "relation":  "parameter_of",
+                      "description":  "PARAM_UW_IMBALANCE characterizes PARAM_INDUCTANCE.",
+                      "confidence":  "measured",
+                      "source_ids":  "SRC_STEP1_WP1_EXEC;SRC_STEP2_B4_WINDING_SPEC;SRC_STEP2_B5_SLOT;SRC_STEP2_A4_COOLING"
+                  },
+                  {
+                      "edge_id":  "E053",
+                      "source":  "PARAM_CAP_VALUE",
+                      "target":  "COMP_CAPACITOR",
+                      "relation":  "parameter_of",
+                      "description":  "PARAM_CAP_VALUE characterizes COMP_CAPACITOR.",
+                      "confidence":  "measured",
+                      "source_ids":  "SRC_STEP1_WP1_EXEC;SRC_STEP2_B4_WINDING_SPEC;SRC_STEP2_B5_SLOT;SRC_STEP2_A4_COOLING"
+                  },
+                  {
+                      "edge_id":  "E054",
+                      "source":  "PARAM_SLOT_DIM",
+                      "target":  "COMP_SLOT",
+                      "relation":  "parameter_of",
+                      "description":  "PARAM_SLOT_DIM characterizes COMP_SLOT.",
+                      "confidence":  "measured",
+                      "source_ids":  "SRC_STEP1_WP1_EXEC;SRC_STEP2_B4_WINDING_SPEC;SRC_STEP2_B5_SLOT;SRC_STEP2_A4_COOLING"
+                  },
+                  {
+                      "edge_id":  "E055",
+                      "source":  "PARAM_WINDING_TURNS",
+                      "target":  "COMP_COPPER_WINDING",
+                      "relation":  "parameter_of",
+                      "description":  "PARAM_WINDING_TURNS characterizes COMP_COPPER_WINDING.",
+                      "confidence":  "measured",
+                      "source_ids":  "SRC_STEP1_WP1_EXEC;SRC_STEP2_B4_WINDING_SPEC;SRC_STEP2_B5_SLOT;SRC_STEP2_A4_COOLING"
+                  },
+                  {
+                      "edge_id":  "E056",
+                      "source":  "PARAM_WIRE_DIAMETER",
+                      "target":  "COMP_COPPER_WINDING",
+                      "relation":  "parameter_of",
+                      "description":  "PARAM_WIRE_DIAMETER characterizes COMP_COPPER_WINDING.",
+                      "confidence":  "measured",
+                      "source_ids":  "SRC_STEP1_WP1_EXEC;SRC_STEP2_B4_WINDING_SPEC;SRC_STEP2_B5_SLOT;SRC_STEP2_A4_COOLING"
+                  },
+                  {
+                      "edge_id":  "E057",
+                      "source":  "PARAM_COOLING_LAPS",
+                      "target":  "SUBSYS_COOLING",
+                      "relation":  "parameter_of",
+                      "description":  "PARAM_COOLING_LAPS characterizes SUBSYS_COOLING.",
+                      "confidence":  "measured",
+                      "source_ids":  "SRC_STEP1_WP1_EXEC;SRC_STEP2_B4_WINDING_SPEC;SRC_STEP2_B5_SLOT;SRC_STEP2_A4_COOLING"
+                  },
+                  {
+                      "edge_id":  "E058",
+                      "source":  "PARAM_UW_IMBALANCE",
+                      "target":  "COMP_WINDING_SUBASM",
+                      "relation":  "explained_by",
+                      "description":  "A1 explains UW imbalance with coupling and measurement condition.",
+                      "confidence":  "observed_presumed",
+                      "source_ids":  "SRC_STEP2_A1_INDUCTANCE;SRC_STEP2_3OPL"
+                  },
+                  {
+                      "edge_id":  "E059",
+                      "source":  "COMP_TCU",
+                      "target":  "FUNC_CONTROL_TORQUE",
+                      "relation":  "controls",
+                      "description":  "TCU controls torque command.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "edge_id":  "E060",
+                      "source":  "COMP_PCB_LOGIC",
+                      "target":  "FUNC_CONTROL_TORQUE",
+                      "relation":  "controls",
+                      "description":  "PCB logic controls inverter current loops.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "edge_id":  "E061",
+                      "source":  "COMP_TCU",
+                      "target":  "MITIGATE_TORQUE_REDIST",
+                      "relation":  "controls",
+                      "description":  "TCU controls torque redistribution.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "edge_id":  "E062",
+                      "source":  "MITIGATE_TORQUE_REDIST",
+                      "target":  "FUNC_CONTINUE_TORQUE_CONTROL",
+                      "relation":  "supports",
+                      "description":  "Torque redistribution supports continuity.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "edge_id":  "E063",
+                      "source":  "MITIGATE_REDUNDANCY",
+                      "target":  "FUNC_CONTINUE_TORQUE_CONTROL",
+                      "relation":  "supports",
+                      "description":  "4-inverter redundancy supports continuity.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "edge_id":  "E064",
+                      "source":  "FM_IGBT_COOLING_FAILURE",
+                      "target":  "COMP_IGBT",
+                      "relation":  "affects",
+                      "description":  "FM_IGBT_COOLING_FAILURE affects COMP_IGBT.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E065",
+                      "source":  "FM_IGBT_COOLING_FAILURE",
+                      "target":  "CAUSE_COOLANT_BLOCKAGE_OR_LEAKAGE",
+                      "relation":  "caused_by",
+                      "description":  "FM_IGBT_COOLING_FAILURE is caused by CAUSE_COOLANT_BLOCKAGE_OR_LEAKAGE.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E066",
+                      "source":  "FM_IGBT_COOLING_FAILURE",
+                      "target":  "EFFECT_IGBT_OVERHEATING",
+                      "relation":  "causes_effect",
+                      "description":  "FM_IGBT_COOLING_FAILURE causes EFFECT_IGBT_OVERHEATING.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E067",
+                      "source":  "FM_IGBT_COOLING_FAILURE",
+                      "target":  "DETECT_TEMP_RISE",
+                      "relation":  "detected_by",
+                      "description":  "FM_IGBT_COOLING_FAILURE is detected by DETECT_TEMP_RISE.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E068",
+                      "source":  "FM_IGBT_COOLING_FAILURE",
+                      "target":  "MITIGATE_DIRECT_COOLING",
+                      "relation":  "mitigated_by",
+                      "description":  "FM_IGBT_COOLING_FAILURE is mitigated by MITIGATE_DIRECT_COOLING.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_STEP2_A4_COOLING;SRC_STEP2_A5_CONNECTORS"
+                  },
+                  {
+                      "edge_id":  "E069",
+                      "source":  "FM_POSITION_SENSOR_FAILURE",
+                      "target":  "COMP_POS_SENSOR",
+                      "relation":  "affects",
+                      "description":  "FM_POSITION_SENSOR_FAILURE affects COMP_POS_SENSOR.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E070",
+                      "source":  "FM_POSITION_SENSOR_FAILURE",
+                      "target":  "CAUSE_SIGNAL_LOSS_OR_CORRUPTION",
+                      "relation":  "caused_by",
+                      "description":  "FM_POSITION_SENSOR_FAILURE is caused by CAUSE_SIGNAL_LOSS_OR_CORRUPTION.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E071",
+                      "source":  "FM_POSITION_SENSOR_FAILURE",
+                      "target":  "EFFECT_INVERTER_PAIR_SHUTOFF",
+                      "relation":  "causes_effect",
+                      "description":  "FM_POSITION_SENSOR_FAILURE causes EFFECT_INVERTER_PAIR_SHUTOFF.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E072",
+                      "source":  "FM_POSITION_SENSOR_FAILURE",
+                      "target":  "DETECT_NONZERO_AVG_CURRENT",
+                      "relation":  "detected_by",
+                      "description":  "FM_POSITION_SENSOR_FAILURE is detected by DETECT_NONZERO_AVG_CURRENT.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E073",
+                      "source":  "FM_POSITION_SENSOR_FAILURE",
+                      "target":  "MITIGATE_INVERTER_SHUTOFF",
+                      "relation":  "mitigated_by",
+                      "description":  "FM_POSITION_SENSOR_FAILURE is mitigated by MITIGATE_INVERTER_SHUTOFF.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_STEP2_A4_COOLING;SRC_STEP2_A5_CONNECTORS"
+                  },
+                  {
+                      "edge_id":  "E074",
+                      "source":  "FM_CURRENT_SENSOR_FAILURE",
+                      "target":  "COMP_CURRENT_SENSOR",
+                      "relation":  "affects",
+                      "description":  "FM_CURRENT_SENSOR_FAILURE affects COMP_CURRENT_SENSOR.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E075",
+                      "source":  "FM_CURRENT_SENSOR_FAILURE",
+                      "target":  "CAUSE_SIGNAL_LOSS_OR_CORRUPTION",
+                      "relation":  "caused_by",
+                      "description":  "FM_CURRENT_SENSOR_FAILURE is caused by CAUSE_SIGNAL_LOSS_OR_CORRUPTION.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E076",
+                      "source":  "FM_CURRENT_SENSOR_FAILURE",
+                      "target":  "EFFECT_SINGLE_INVERTER_SHUTOFF",
+                      "relation":  "causes_effect",
+                      "description":  "FM_CURRENT_SENSOR_FAILURE causes EFFECT_SINGLE_INVERTER_SHUTOFF.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E077",
+                      "source":  "FM_CURRENT_SENSOR_FAILURE",
+                      "target":  "DETECT_PEAK_CURRENT",
+                      "relation":  "detected_by",
+                      "description":  "FM_CURRENT_SENSOR_FAILURE is detected by DETECT_PEAK_CURRENT.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E078",
+                      "source":  "FM_CURRENT_SENSOR_FAILURE",
+                      "target":  "MITIGATE_INVERTER_SHUTOFF",
+                      "relation":  "mitigated_by",
+                      "description":  "FM_CURRENT_SENSOR_FAILURE is mitigated by MITIGATE_INVERTER_SHUTOFF.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_STEP2_A4_COOLING;SRC_STEP2_A5_CONNECTORS"
+                  },
+                  {
+                      "edge_id":  "E079",
+                      "source":  "FM_CONTROLLER_COMM_FAILURE",
+                      "target":  "DESIGN_REDUNDANT_BOARDS",
+                      "relation":  "affects",
+                      "description":  "FM_CONTROLLER_COMM_FAILURE affects DESIGN_REDUNDANT_BOARDS.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E080",
+                      "source":  "FM_CONTROLLER_COMM_FAILURE",
+                      "target":  "CAUSE_SIGNAL_LOSS_OR_CORRUPTION",
+                      "relation":  "caused_by",
+                      "description":  "FM_CONTROLLER_COMM_FAILURE is caused by CAUSE_SIGNAL_LOSS_OR_CORRUPTION.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E081",
+                      "source":  "FM_CONTROLLER_COMM_FAILURE",
+                      "target":  "EFFECT_INVERTER_PAIR_SHUTOFF",
+                      "relation":  "causes_effect",
+                      "description":  "FM_CONTROLLER_COMM_FAILURE causes EFFECT_INVERTER_PAIR_SHUTOFF.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E082",
+                      "source":  "FM_CONTROLLER_COMM_FAILURE",
+                      "target":  "DETECT_INVERTER_DISCREPANCY",
+                      "relation":  "detected_by",
+                      "description":  "FM_CONTROLLER_COMM_FAILURE is detected by DETECT_INVERTER_DISCREPANCY.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E083",
+                      "source":  "FM_CONTROLLER_COMM_FAILURE",
+                      "target":  "MITIGATE_TORQUE_REDIST",
+                      "relation":  "mitigated_by",
+                      "description":  "FM_CONTROLLER_COMM_FAILURE is mitigated by MITIGATE_TORQUE_REDIST.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_STEP2_A4_COOLING;SRC_STEP2_A5_CONNECTORS"
+                  },
+                  {
+                      "edge_id":  "E084",
+                      "source":  "FM_CONTROLLER_FAILURE",
+                      "target":  "COMP_CONTROLLER_BOARD",
+                      "relation":  "affects",
+                      "description":  "FM_CONTROLLER_FAILURE affects COMP_CONTROLLER_BOARD.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E085",
+                      "source":  "FM_CONTROLLER_FAILURE",
+                      "target":  "CAUSE_SIGNAL_LOSS_OR_CORRUPTION",
+                      "relation":  "caused_by",
+                      "description":  "FM_CONTROLLER_FAILURE is caused by CAUSE_SIGNAL_LOSS_OR_CORRUPTION.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E086",
+                      "source":  "FM_CONTROLLER_FAILURE",
+                      "target":  "EFFECT_SINGLE_INVERTER_SHUTOFF",
+                      "relation":  "causes_effect",
+                      "description":  "FM_CONTROLLER_FAILURE causes EFFECT_SINGLE_INVERTER_SHUTOFF.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E087",
+                      "source":  "FM_CONTROLLER_FAILURE",
+                      "target":  "DETECT_CURRENT_DEVIATION",
+                      "relation":  "detected_by",
+                      "description":  "FM_CONTROLLER_FAILURE is detected by DETECT_CURRENT_DEVIATION.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E088",
+                      "source":  "FM_CONTROLLER_FAILURE",
+                      "target":  "MITIGATE_INVERTER_SHUTOFF",
+                      "relation":  "mitigated_by",
+                      "description":  "FM_CONTROLLER_FAILURE is mitigated by MITIGATE_INVERTER_SHUTOFF.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_STEP2_A4_COOLING;SRC_STEP2_A5_CONNECTORS"
+                  },
+                  {
+                      "edge_id":  "E089",
+                      "source":  "FM_INVERTER_COMMAND_FAILURE",
+                      "target":  "COMP_GATE_DRIVER",
+                      "relation":  "affects",
+                      "description":  "FM_INVERTER_COMMAND_FAILURE affects COMP_GATE_DRIVER.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E090",
+                      "source":  "FM_INVERTER_COMMAND_FAILURE",
+                      "target":  "CAUSE_SIGNAL_LOSS_OR_CORRUPTION",
+                      "relation":  "caused_by",
+                      "description":  "FM_INVERTER_COMMAND_FAILURE is caused by CAUSE_SIGNAL_LOSS_OR_CORRUPTION.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E091",
+                      "source":  "FM_INVERTER_COMMAND_FAILURE",
+                      "target":  "EFFECT_SINGLE_INVERTER_SHUTOFF",
+                      "relation":  "causes_effect",
+                      "description":  "FM_INVERTER_COMMAND_FAILURE causes EFFECT_SINGLE_INVERTER_SHUTOFF.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E092",
+                      "source":  "FM_INVERTER_COMMAND_FAILURE",
+                      "target":  "DETECT_INVERTER_DISCREPANCY",
+                      "relation":  "detected_by",
+                      "description":  "FM_INVERTER_COMMAND_FAILURE is detected by DETECT_INVERTER_DISCREPANCY.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E093",
+                      "source":  "FM_INVERTER_COMMAND_FAILURE",
+                      "target":  "MITIGATE_INVERTER_SHUTOFF",
+                      "relation":  "mitigated_by",
+                      "description":  "FM_INVERTER_COMMAND_FAILURE is mitigated by MITIGATE_INVERTER_SHUTOFF.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_STEP2_A4_COOLING;SRC_STEP2_A5_CONNECTORS"
+                  },
+                  {
+                      "edge_id":  "E094",
+                      "source":  "FM_INVERTER_OPEN_CIRCUIT",
+                      "target":  "COMP_IGBT",
+                      "relation":  "affects",
+                      "description":  "FM_INVERTER_OPEN_CIRCUIT affects COMP_IGBT.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E095",
+                      "source":  "FM_INVERTER_OPEN_CIRCUIT",
+                      "target":  "CAUSE_SIGNAL_LOSS_OR_CORRUPTION",
+                      "relation":  "caused_by",
+                      "description":  "FM_INVERTER_OPEN_CIRCUIT is caused by CAUSE_SIGNAL_LOSS_OR_CORRUPTION.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E096",
+                      "source":  "FM_INVERTER_OPEN_CIRCUIT",
+                      "target":  "EFFECT_SINGLE_INVERTER_SHUTOFF",
+                      "relation":  "causes_effect",
+                      "description":  "FM_INVERTER_OPEN_CIRCUIT causes EFFECT_SINGLE_INVERTER_SHUTOFF.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E097",
+                      "source":  "FM_INVERTER_OPEN_CIRCUIT",
+                      "target":  "DETECT_CURRENT_DEVIATION",
+                      "relation":  "detected_by",
+                      "description":  "FM_INVERTER_OPEN_CIRCUIT is detected by DETECT_CURRENT_DEVIATION.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E098",
+                      "source":  "FM_INVERTER_OPEN_CIRCUIT",
+                      "target":  "MITIGATE_INVERTER_SHUTOFF",
+                      "relation":  "mitigated_by",
+                      "description":  "FM_INVERTER_OPEN_CIRCUIT is mitigated by MITIGATE_INVERTER_SHUTOFF.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_STEP2_A4_COOLING;SRC_STEP2_A5_CONNECTORS"
+                  },
+                  {
+                      "edge_id":  "E099",
+                      "source":  "FM_WINDING_INSULATION_FAILURE",
+                      "target":  "COMP_WINDING_SUBASM",
+                      "relation":  "affects",
+                      "description":  "FM_WINDING_INSULATION_FAILURE affects COMP_WINDING_SUBASM.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E100",
+                      "source":  "FM_WINDING_INSULATION_FAILURE",
+                      "target":  "CAUSE_INSULATION_DEGRADATION",
+                      "relation":  "caused_by",
+                      "description":  "FM_WINDING_INSULATION_FAILURE is caused by CAUSE_INSULATION_DEGRADATION.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E101",
+                      "source":  "FM_WINDING_INSULATION_FAILURE",
+                      "target":  "EFFECT_SHORT_CIRCUIT_OR_GROUND_FAULT",
+                      "relation":  "causes_effect",
+                      "description":  "FM_WINDING_INSULATION_FAILURE causes EFFECT_SHORT_CIRCUIT_OR_GROUND_FAULT.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E102",
+                      "source":  "FM_WINDING_INSULATION_FAILURE",
+                      "target":  "DETECT_TEMP_RISE",
+                      "relation":  "detected_by",
+                      "description":  "FM_WINDING_INSULATION_FAILURE is detected by DETECT_TEMP_RISE.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E103",
+                      "source":  "FM_WINDING_INSULATION_FAILURE",
+                      "target":  "MITIGATE_INSULATION",
+                      "relation":  "mitigated_by",
+                      "description":  "FM_WINDING_INSULATION_FAILURE is mitigated by MITIGATE_INSULATION.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_STEP2_A4_COOLING;SRC_STEP2_A5_CONNECTORS"
+                  },
+                  {
+                      "edge_id":  "E104",
+                      "source":  "FM_DUST_WATER_INGRESS",
+                      "target":  "SUBSYS_CONNECTOR_SEAL",
+                      "relation":  "affects",
+                      "description":  "FM_DUST_WATER_INGRESS affects SUBSYS_CONNECTOR_SEAL.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E105",
+                      "source":  "FM_DUST_WATER_INGRESS",
+                      "target":  "CAUSE_SEAL_OR_FILTER_DEGRADATION",
+                      "relation":  "caused_by",
+                      "description":  "FM_DUST_WATER_INGRESS is caused by CAUSE_SEAL_OR_FILTER_DEGRADATION.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E106",
+                      "source":  "FM_DUST_WATER_INGRESS",
+                      "target":  "EFFECT_CORROSION_OR_CONTAMINATION",
+                      "relation":  "causes_effect",
+                      "description":  "FM_DUST_WATER_INGRESS causes EFFECT_CORROSION_OR_CONTAMINATION.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E107",
+                      "source":  "FM_DUST_WATER_INGRESS",
+                      "target":  "DETECT_TEMP_RISE",
+                      "relation":  "detected_by",
+                      "description":  "FM_DUST_WATER_INGRESS is detected by DETECT_TEMP_RISE.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E108",
+                      "source":  "FM_DUST_WATER_INGRESS",
+                      "target":  "MITIGATE_SEALING",
+                      "relation":  "mitigated_by",
+                      "description":  "FM_DUST_WATER_INGRESS is mitigated by MITIGATE_SEALING.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_STEP2_A4_COOLING;SRC_STEP2_A5_CONNECTORS"
+                  },
+                  {
+                      "edge_id":  "E109",
+                      "source":  "FM_HV_TERMINAL_LOOSENING",
+                      "target":  "COMP_HV_CABLE",
+                      "relation":  "affects",
+                      "description":  "FM_HV_TERMINAL_LOOSENING affects COMP_HV_CABLE.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E110",
+                      "source":  "FM_HV_TERMINAL_LOOSENING",
+                      "target":  "CAUSE_SEAL_OR_FILTER_DEGRADATION",
+                      "relation":  "caused_by",
+                      "description":  "FM_HV_TERMINAL_LOOSENING is caused by CAUSE_SEAL_OR_FILTER_DEGRADATION.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E111",
+                      "source":  "FM_HV_TERMINAL_LOOSENING",
+                      "target":  "EFFECT_TORQUE_DISTURBANCE",
+                      "relation":  "causes_effect",
+                      "description":  "FM_HV_TERMINAL_LOOSENING causes EFFECT_TORQUE_DISTURBANCE.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E112",
+                      "source":  "FM_HV_TERMINAL_LOOSENING",
+                      "target":  "DETECT_TEMP_RISE",
+                      "relation":  "detected_by",
+                      "description":  "FM_HV_TERMINAL_LOOSENING is detected by DETECT_TEMP_RISE.",
+                      "confidence":  "synthetic_demo",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_SYNTH_FMEA_ASSUMPTIONS"
+                  },
+                  {
+                      "edge_id":  "E113",
+                      "source":  "FM_HV_TERMINAL_LOOSENING",
+                      "target":  "MITIGATE_SEALING",
+                      "relation":  "mitigated_by",
+                      "description":  "FM_HV_TERMINAL_LOOSENING is mitigated by MITIGATE_SEALING.",
+                      "confidence":  "observed",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL;SRC_STEP2_A4_COOLING;SRC_STEP2_A5_CONNECTORS"
+                  },
+                  {
+                      "edge_id":  "E114",
+                      "source":  "DETECT_NONZERO_AVG_CURRENT",
+                      "target":  "COMP_PCB_LOGIC",
+                      "relation":  "implemented_in",
+                      "description":  "DETECT_NONZERO_AVG_CURRENT is implemented in PCB logic.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "edge_id":  "E115",
+                      "source":  "DETECT_NONZERO_AVG_CURRENT",
+                      "target":  "MITIGATE_INVERTER_SHUTOFF",
+                      "relation":  "triggers",
+                      "description":  "DETECT_NONZERO_AVG_CURRENT triggers shutoff.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "edge_id":  "E116",
+                      "source":  "DETECT_PEAK_CURRENT",
+                      "target":  "COMP_PCB_LOGIC",
+                      "relation":  "implemented_in",
+                      "description":  "DETECT_PEAK_CURRENT is implemented in PCB logic.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "edge_id":  "E117",
+                      "source":  "DETECT_PEAK_CURRENT",
+                      "target":  "MITIGATE_INVERTER_SHUTOFF",
+                      "relation":  "triggers",
+                      "description":  "DETECT_PEAK_CURRENT triggers shutoff.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "edge_id":  "E118",
+                      "source":  "DETECT_CURRENT_DEVIATION",
+                      "target":  "COMP_PCB_LOGIC",
+                      "relation":  "implemented_in",
+                      "description":  "DETECT_CURRENT_DEVIATION is implemented in PCB logic.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "edge_id":  "E119",
+                      "source":  "DETECT_CURRENT_DEVIATION",
+                      "target":  "MITIGATE_INVERTER_SHUTOFF",
+                      "relation":  "triggers",
+                      "description":  "DETECT_CURRENT_DEVIATION triggers shutoff.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "edge_id":  "E120",
+                      "source":  "DETECT_INVERTER_DISCREPANCY",
+                      "target":  "COMP_PCB_LOGIC",
+                      "relation":  "implemented_in",
+                      "description":  "DETECT_INVERTER_DISCREPANCY is implemented in PCB logic.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "edge_id":  "E121",
+                      "source":  "DETECT_INVERTER_DISCREPANCY",
+                      "target":  "MITIGATE_INVERTER_SHUTOFF",
+                      "relation":  "triggers",
+                      "description":  "DETECT_INVERTER_DISCREPANCY triggers shutoff.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "edge_id":  "E122",
+                      "source":  "MITIGATE_INVERTER_SHUTOFF",
+                      "target":  "MITIGATE_TORQUE_REDIST",
+                      "relation":  "enables",
+                      "description":  "Shutoff enables redistribution.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "edge_id":  "E123",
+                      "source":  "MITIGATE_TORQUE_REDIST",
+                      "target":  "EFFECT_MAINTAINED_TORQUE_CONTROL_CONTINUITY",
+                      "relation":  "causes_effect",
+                      "description":  "Redistribution maintains continuity.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "edge_id":  "E124",
+                      "source":  "SIM_4INV_FAILURE_TEST",
+                      "target":  "EFFECT_MAINTAINED_TORQUE_CONTROL_CONTINUITY",
+                      "relation":  "demonstrates",
+                      "description":  "4-inverter test demonstrated continuity.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  },
+                  {
+                      "edge_id":  "E125",
+                      "source":  "SIM_1INV_FAILURE_TEST",
+                      "target":  "EFFECT_TORQUE_CONTROL_FUNCTION_FAILURE",
+                      "relation":  "demonstrates",
+                      "description":  "1-inverter comparison showed failure.",
+                      "confidence":  "simulated",
+                      "source_ids":  "SRC_STEP2_WP5_MODEL"
+                  }
+              ],
+    "evidence":  [
+
+                 ],
+    "fmea_rows":  [
+
+                  ],
+    "confidence_summary":  {
+
+                           }
+}
